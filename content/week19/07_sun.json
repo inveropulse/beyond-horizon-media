@@ -1,0 +1,86 @@
+{
+  "income": 9650,
+  "audio": "bed_02.wav",
+  "caption": "Funeral policies for four people is R640 a month and I wouldn't drop one. What's the line on your statement you'd never cut?",
+  "hashtags": [
+    "#southafrica",
+    "#money",
+    "#howispendmysalary",
+    "#spendingbreakdown",
+    "#livingcostsSA"
+  ],
+  "theme": {
+    "bg": "#0E1525",
+    "fg": "#FFFFFF",
+    "muted": "#93A4C0",
+    "accent": "#3DDC97",
+    "rule": "#22304A",
+    "wordmark": "Beyond Horizon"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "How I spend\nmy R9 650 p/m\nfrom a school kitchen\nand a vetkoek stall",
+      "footer": "South Africa"
+    },
+    {
+      "kind": "persona",
+      "title": "Living in Frankfort",
+      "body": "Female, 58\nSingle, raising her grandson (9)\nJob: School cook on the feeding scheme, sells vetkoek and chips from home\nNet income: R9 650 p/m"
+    },
+    {
+      "kind": "line",
+      "title": "Groceries",
+      "amount": "R2 800 p/m",
+      "includes": "Mealie meal, flour, cooking oil, chicken, milk for the boy",
+      "body": "The school feeds him at lunch. Evenings and weekends are on me."
+    },
+    {
+      "kind": "line",
+      "title": "Vetkoek stock and gas",
+      "amount": "R1 650 p/m",
+      "includes": "Flour, oil, mince, a gas bottle every three weeks",
+      "body": "It's money in before it's money out. Some weeks it's the other way round."
+    },
+    {
+      "kind": "line",
+      "title": "Grandson's school costs",
+      "amount": "R900 p/m",
+      "includes": "Uniform, stationery, transport, the trip levy",
+      "body": "Every term there's something new that needs paying by Friday."
+    },
+    {
+      "kind": "line",
+      "title": "Black tax",
+      "amount": "R800 p/m",
+      "includes": "My sister in Heilbron, she can't work any more",
+      "body": "I send it on the 3rd with the airtime."
+    },
+    {
+      "kind": "line",
+      "title": "Funeral policies",
+      "amount": "R640 p/m",
+      "includes": "Four people: me, my grandson, my sister, my late husband's mother",
+      "body": "I would cut anything before this. It's the one I'm sure about."
+    },
+    {
+      "kind": "line",
+      "title": "Everything else",
+      "amount": "R2 330 p/m",
+      "includes": "Prepaid electricity, rates and water, airtime, stokvel R500, church, Friday kota R520",
+      "body": "The kota is R520 a month, which is more than I'd say out loud. It's the one thing I buy for myself."
+    },
+    {
+      "kind": "reckoning",
+      "title": "What's left",
+      "amount": "R530",
+      "body": "Out of R9 650. About R17 a day. I keep it for the weeks the vetkoek don't sell."
+    },
+    {
+      "kind": "cta",
+      "title": "I stopped guessing",
+      "body": "I uploaded my statement to Beyond Horizon with my grandson's help and it sorted everything into categories.\n\nThe kota was the one that surprised me.\n\nNo bank login needed.",
+      "footer": "beyondhorizon.app — free to start"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "income": 36800,
+  "audio": "bed_03.wav",
+  "caption": "R1 800 on boots that fit for five months. Is R3 600 a month on school sport normal or are we mad?",
+  "hashtags": [
+    "#southafrica",
+    "#money",
+    "#salarybreakdown",
+    "#livingcostsSA",
+    "#budgetingforsouthafricans"
+  ],
+  "theme": {
+    "bg": "#0E1525",
+    "fg": "#FFFFFF",
+    "muted": "#93A4C0",
+    "accent": "#3DDC97",
+    "rule": "#22304A",
+    "wordmark": "Beyond Horizon"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "What two kids'\nschool sport costs us\non R36 800 p/m",
+      "footer": "South Africa"
+    },
+    {
+      "kind": "persona",
+      "title": "Living in Brackenfell",
+      "body": "Him 40, her 38\nMarried, son (14) plays rugby, daughter (11) plays hockey\nJobs: Operations supervisor at a port logistics firm & dental receptionist\nCombined net: R36 800 p/m"
+    },
+    {
+      "kind": "line",
+      "title": "Bond",
+      "amount": "R10 200 p/m",
+      "includes": "Three bedroom in Brackenfell, rates",
+      "body": "The bond is half the stress. The other half is the schedule."
+    },
+    {
+      "kind": "line",
+      "title": "Groceries",
+      "amount": "R5 400 p/m",
+      "includes": "A family shop and a lot of extra bread for the team",
+      "body": "A rugby team eats like a rugby team. We feed three extra boys most Fridays."
+    },
+    {
+      "kind": "line",
+      "title": "Cars",
+      "amount": "R4 900 p/m",
+      "includes": "One instalment, petrol, insurance",
+      "body": "Away games are every second Saturday and none of them are close."
+    },
+    {
+      "kind": "line",
+      "title": "School and sport",
+      "amount": "R3 600 p/m",
+      "includes": "Club fees, kit, boots R1 800, tournament levy, petrol to away games",
+      "body": "He outgrew the boots in five months. The hockey stick was another R750. This is the one I wouldn't have guessed."
+    },
+    {
+      "kind": "line",
+      "title": "Aftercare",
+      "amount": "R1 900 p/m",
+      "includes": "Our daughter, two afternoons a week",
+      "body": "The sport schedule only works because of aftercare."
+    },
+    {
+      "kind": "line",
+      "title": "Everything else",
+      "amount": "R9 300 p/m",
+      "includes": "Medical aid, electricity, phone, fibre, funeral policies, stokvel, black tax, pocket money",
+      "body": "Black tax is R1 500 of it. Medical aid is most of the rest."
+    },
+    {
+      "kind": "reckoning",
+      "title": "What's left",
+      "amount": "R1 500",
+      "body": "Out of R36 800. That's the whole season, and nothing in the budget for a new pair of boots in March."
+    },
+    {
+      "kind": "cta",
+      "title": "I stopped guessing",
+      "body": "We tagged every sport transaction in Beyond Horizon after uploading our statements, and it added them up.\n\nWe'd said about R1 500.\n\nNo bank login needed.",
+      "footer": "beyondhorizon.app — free to start"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "income": 17200,
+  "audio": "bed_02.wav",
+  "caption": "Six small fees I never once opened. Do you read your statement line by line or just check the balance?",
+  "hashtags": [
+    "#southafrica",
+    "#money",
+    "#budgeting",
+    "#spendingbreakdown",
+    "#howispendmysalary"
+  ],
+  "theme": {
+    "bg": "#0E1525",
+    "fg": "#FFFFFF",
+    "muted": "#93A4C0",
+    "accent": "#3DDC97",
+    "rule": "#22304A",
+    "wordmark": "Beyond Horizon"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "The R1 640 in small fees\nI never looked at,\non R17 200 p/m",
+      "footer": "South Africa"
+    },
+    {
+      "kind": "persona",
+      "title": "Living in Malmesbury",
+      "body": "Female, 28\nSingle, no kids\nJob: Lab analyst at a grain mill\nNet salary: R17 200 p/m"
+    },
+    {
+      "kind": "line",
+      "title": "Rent",
+      "amount": "R4 900 p/m",
+      "includes": "One bedroom flat, water, refuse",
+      "body": "It's an okay flat. It's R4 900 because I stopped looking at the nicer ones."
+    },
+    {
+      "kind": "line",
+      "title": "Groceries",
+      "amount": "R2 700 p/m",
+      "includes": "Shoprite, with the odd Checkers shop when I want something nice",
+      "body": "I plan this one and I usually stay inside it."
+    },
+    {
+      "kind": "line",
+      "title": "Petrol",
+      "amount": "R1 800 p/m",
+      "includes": "Driving to the mill and back, plus Saturday errands",
+      "body": "The mill is outside town. Everyone drives."
+    },
+    {
+      "kind": "line",
+      "title": "Fees and small charges",
+      "amount": "R1 640 p/m",
+      "includes": "ATM fees R210, account fee R189, cash-send fees R260, airtime in R10 bits R340, delivery fees R410, overdraft interest R231",
+      "body": "I only added it up because it was on a list. R1 640 is a lot of Sunday lunches."
+    },
+    {
+      "kind": "line",
+      "title": "Black tax",
+      "amount": "R1 200 p/m",
+      "includes": "My dad's electricity and my brother's taxi fare",
+      "body": "I send it by cash-send. Yes, that's where some of the fees came from."
+    },
+    {
+      "kind": "line",
+      "title": "Everything else",
+      "amount": "R3 900 p/m",
+      "includes": "Electricity, phone, medical aid, funeral policy, stokvel, clothes, a savings bit",
+      "body": "The stokvel is R300 and I haven't missed a month in three years."
+    },
+    {
+      "kind": "reckoning",
+      "title": "What's left",
+      "amount": "R1 060",
+      "body": "Out of R17 200. The R1 640 is more than I have left at the end of the month."
+    },
+    {
+      "kind": "cta",
+      "title": "I stopped guessing",
+      "body": "I uploaded my statement to Beyond Horizon and recurring expense detection pulled out every small charge.\n\nI didn't know I paid an overdraft fee at all.\n\nNo bank login needed.",
+      "footer": "beyondhorizon.app — free to start"
+    }
+  ]
+}

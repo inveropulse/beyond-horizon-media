@@ -1,0 +1,86 @@
+{
+  "income": 28500,
+  "audio": "bed_03.wav",
+  "caption": "22 people, one lamb and a R4 200 lunch. Would you host, or would you tell the family to bring a plate?",
+  "hashtags": [
+    "#southafrica",
+    "#money",
+    "#spendingbreakdown",
+    "#livingcostsSA",
+    "#budgetingforsouthafricans"
+  ],
+  "theme": {
+    "bg": "#0E1525",
+    "fg": "#FFFFFF",
+    "muted": "#93A4C0",
+    "accent": "#3DDC97",
+    "rule": "#22304A",
+    "wordmark": "Beyond Horizon"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "What hosting\nChristmas lunch costs us\non R28 500 p/m",
+      "footer": "South Africa"
+    },
+    {
+      "kind": "persona",
+      "title": "Living in Burgersfort",
+      "body": "Him 37, her 35\nMarried, two kids (10 and 6)\nJobs: Mine safety officer & primary school secretary\nCombined net: R28 500 p/m (December)"
+    },
+    {
+      "kind": "line",
+      "title": "Bond",
+      "amount": "R7 500 p/m",
+      "includes": "Three bedroom in Burgersfort, rates",
+      "body": "The bond is the one number that never moves in December. Everything else does."
+    },
+    {
+      "kind": "line",
+      "title": "Christmas lunch",
+      "amount": "R4 200 p/m",
+      "includes": "A lamb, beef, chicken, salads, cooldrink, two cases of beer, ice",
+      "body": "Twenty-two people, because her mother counted the cousins. R4 200 is what we paid. It was not what we planned."
+    },
+    {
+      "kind": "line",
+      "title": "Groceries",
+      "amount": "R3 800 p/m",
+      "includes": "Normal food, plus the extra bread and milk for guests",
+      "body": "Guests eat. That's the part we didn't price in."
+    },
+    {
+      "kind": "line",
+      "title": "Kids' gifts and clothes",
+      "amount": "R3 000 p/m",
+      "includes": "New school shoes for January, one bicycle, Christmas outfits",
+      "body": "The bicycle was R1 400. The shoes were the sensible part."
+    },
+    {
+      "kind": "line",
+      "title": "Black tax",
+      "amount": "R2 000 p/m",
+      "includes": "My parents and her mother, double what we send in other months",
+      "body": "December is when it goes up. We stopped arguing about it years ago."
+    },
+    {
+      "kind": "line",
+      "title": "Everything else",
+      "amount": "R6 700 p/m",
+      "includes": "Fuel, electricity, medical aid, phone, funeral policies, stokvel, insurance",
+      "body": "Our December stokvel payout is in here. Last year it covered the lamb. This year it covered the rest."
+    },
+    {
+      "kind": "reckoning",
+      "title": "What's left",
+      "amount": "R1 300",
+      "body": "Out of R28 500. After the lunch, that's what the month left. The January school fees are not in this number."
+    },
+    {
+      "kind": "cta",
+      "title": "I stopped guessing",
+      "body": "We uploaded last December's statement to Beyond Horizon and it sorted every transaction.\n\nWe'd guessed the lunch at R2 500.\n\nNo bank login needed.",
+      "footer": "beyondhorizon.app — free to start"
+    }
+  ]
+}

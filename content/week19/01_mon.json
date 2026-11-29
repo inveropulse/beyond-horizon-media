@@ -1,0 +1,86 @@
+{
+  "income": 7100,
+  "audio": "bed_02.wav",
+  "caption": "I tell my wife the Lotto is R100 a month. Is there a line on your statement you round down too?",
+  "hashtags": [
+    "#southafrica",
+    "#salary",
+    "#howispendmysalary",
+    "#budgetingforsouthafricans",
+    "#money"
+  ],
+  "theme": {
+    "bg": "#0E1525",
+    "fg": "#FFFFFF",
+    "muted": "#93A4C0",
+    "accent": "#3DDC97",
+    "rule": "#22304A",
+    "wordmark": "Beyond Horizon"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "How I spend\nmy R7 100 p/m\nas a cane cutter",
+      "footer": "South Africa"
+    },
+    {
+      "kind": "persona",
+      "title": "Living in Pongola",
+      "body": "Male, 40\nMarried, three kids (12, 8 and 3)\nJob: Sugarcane cutter, seasonal contract\nNet income: R7 100 p/m (season average)"
+    },
+    {
+      "kind": "line",
+      "title": "Groceries",
+      "amount": "R2 300 p/m",
+      "includes": "Mealie meal, sugar beans, cooking oil, bread, Sunday chicken",
+      "body": "The sugar beans are cheap. The Sunday chicken is the part nobody in the house will let me cut."
+    },
+    {
+      "kind": "line",
+      "title": "Rent",
+      "amount": "R1 400 p/m",
+      "includes": "Two rooms in Ncotshane, water",
+      "body": "It's not much. It's close enough to walk to the lift."
+    },
+    {
+      "kind": "line",
+      "title": "Lift to the fields",
+      "amount": "R680 p/m",
+      "includes": "Weekly bakkie lift, 5am pickup",
+      "body": "If I miss the lift I miss the shift. I haven't missed one this season."
+    },
+    {
+      "kind": "line",
+      "title": "Black tax",
+      "amount": "R600 p/m",
+      "includes": "My mother in Ulundi",
+      "body": "Sent on the 26th, every month. She has never once asked."
+    },
+    {
+      "kind": "line",
+      "title": "Lotto & betting",
+      "amount": "R400 p/m",
+      "includes": "Two Lotto tickets a week, a few slips on Saturday",
+      "body": "I tell my wife it's R100. It's R400. I'm not proud of this one."
+    },
+    {
+      "kind": "line",
+      "title": "Everything else",
+      "amount": "R1 450 p/m",
+      "includes": "Prepaid electricity, school transport, funeral policy, stokvel, airtime, uniforms",
+      "body": "The funeral policy is R180 and the stokvel is R200. Those two I would never touch."
+    },
+    {
+      "kind": "reckoning",
+      "title": "What's left",
+      "amount": "R270",
+      "body": "Out of R7 100. That's about R9 a day until the 26th. Cane season pays more, off-season pays a lot less."
+    },
+    {
+      "kind": "cta",
+      "title": "I stopped guessing",
+      "body": "I uploaded my statement to Beyond Horizon and it sorted every transaction into categories.\n\nThe betting number was higher than the one I said out loud.\n\nNo bank login needed.",
+      "footer": "beyondhorizon.app — free to start"
+    }
+  ]
+}

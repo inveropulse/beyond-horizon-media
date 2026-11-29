@@ -1,0 +1,86 @@
+{
+  "income": 58400,
+  "audio": "bed_01.wav",
+  "caption": "The salary looks big until you see who it's for. Is R15 300 on family too much or just what the job comes with?",
+  "hashtags": [
+    "#southafrica",
+    "#salary",
+    "#howispendmysalary",
+    "#spendingbreakdown",
+    "#budgetingforsouthafricans"
+  ],
+  "theme": {
+    "bg": "#0E1525",
+    "fg": "#FFFFFF",
+    "muted": "#93A4C0",
+    "accent": "#3DDC97",
+    "rule": "#22304A",
+    "wordmark": "Beyond Horizon"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "How I spend\nmy R58 400 p/m\nwith five people\ndepending on me",
+      "footer": "South Africa"
+    },
+    {
+      "kind": "persona",
+      "title": "Living in Steelpoort",
+      "body": "Male, 33\nSingle, no kids\nJob: Mining engineer\nNet salary: R58 400 p/m\nSupporting: my mother, gogo, two younger siblings"
+    },
+    {
+      "kind": "line",
+      "title": "Black tax",
+      "amount": "R9 500 p/m",
+      "includes": "My mother and gogo, groceries, electricity, a clinic card",
+      "body": "I'm the first person in my family with a degree. The money goes where it's needed."
+    },
+    {
+      "kind": "line",
+      "title": "Car instalment",
+      "amount": "R9 400 p/m",
+      "includes": "Fortuner, insurance, tracker",
+      "body": "I bought it the year I got promoted. It's the one I'd change."
+    },
+    {
+      "kind": "line",
+      "title": "Rent",
+      "amount": "R8 500 p/m",
+      "includes": "Two bedroom in Steelpoort, water",
+      "body": "It's close to the mine. I keep telling myself I'll buy."
+    },
+    {
+      "kind": "line",
+      "title": "Siblings' school fees",
+      "amount": "R5 800 p/m",
+      "includes": "My sister's varsity fees, my brother's boarding school",
+      "body": "In two years one of these ends. I think about that date a lot."
+    },
+    {
+      "kind": "line",
+      "title": "Weekends in Joburg",
+      "amount": "R4 200 p/m",
+      "includes": "Fuel, a hotel, dinners, drinks",
+      "body": "I go every second weekend. I thought it was R2 000. It's not."
+    },
+    {
+      "kind": "line",
+      "title": "Everything else",
+      "amount": "R16 900 p/m",
+      "includes": "Retirement annuity R5 000, medical aid, groceries, electricity, phone, funeral policies for three households, stokvel",
+      "body": "Funeral policies for three households is R620 of that. Nobody asks about it until they need it."
+    },
+    {
+      "kind": "reckoning",
+      "title": "What's left",
+      "amount": "R4 100",
+      "body": "Out of R58 400. On paper that's a lot of money. In practice it's R4 100 and a lot of people."
+    },
+    {
+      "kind": "cta",
+      "title": "I stopped guessing",
+      "body": "I uploaded my statement to Beyond Horizon and tagged everything going to family.\n\nSeeing it as one total was different from seeing it one payment at a time.\n\nNo bank login needed.",
+      "footer": "beyondhorizon.app — free to start"
+    }
+  ]
+}
