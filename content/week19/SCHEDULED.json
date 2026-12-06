@@ -1,0 +1,155 @@
+{
+  "week": "week19",
+  "start": "2026-12-07",
+  "mediaHost": "azure",
+  "scheduledAt": "2026-12-06T05:22:08.913639Z",
+  "posts": [
+    {
+      "day": "01_mon",
+      "channel": "tiktok",
+      "postId": "6b14f04f1c202fc1dc575be3",
+      "dueAt": "2026-12-07T10:35:00.000Z",
+      "status": "scheduled"
+    },
+    {
+      "day": "01_mon",
+      "channel": "instagram",
+      "postId": "6b14f0571c202fc1dc575d9c",
+      "dueAt": "2026-12-07T15:20:00.000Z",
+      "status": "scheduled"
+    },
+    {
+      "day": "01_mon",
+      "channel": "facebook",
+      "postId": "6b14f05fb4760ec00e4a6e44",
+      "dueAt": "2026-12-07T17:45:00.000Z",
+      "status": "scheduled"
+    },
+    {
+      "day": "02_tue",
+      "channel": "tiktok",
+      "postId": "6b14f0686f7991d6c5155b27",
+      "dueAt": "2026-12-08T10:35:00.000Z",
+      "status": "scheduled"
+    },
+    {
+      "day": "02_tue",
+      "channel": "instagram",
+      "postId": "6b14f0708f3fff7d72c00774",
+      "dueAt": "2026-12-08T15:20:00.000Z",
+      "status": "scheduled"
+    },
+    {
+      "day": "02_tue",
+      "channel": "facebook",
+      "postId": "6b14f0791835e1e9e91b37ef",
+      "dueAt": "2026-12-08T17:45:00.000Z",
+      "status": "scheduled"
+    },
+    {
+      "day": "03_wed",
+      "channel": "tiktok",
+      "postId": "6b14f082b4760ec00e4a7f72",
+      "dueAt": "2026-12-09T10:35:00.000Z",
+      "status": "scheduled"
+    },
+    {
+      "day": "03_wed",
+      "channel": "instagram",
+      "postId": "6b14f08a1c202fc1dc576bd5",
+      "dueAt": "2026-12-09T15:20:00.000Z",
+      "status": "scheduled"
+    },
+    {
+      "day": "03_wed",
+      "channel": "facebook",
+      "postId": "6b14f092b4760ec00e4a87c2",
+      "dueAt": "2026-12-09T17:45:00.000Z",
+      "status": "scheduled"
+    },
+    {
+      "day": "04_thu",
+      "channel": "tiktok",
+      "postId": "6b14f09b1835e1e9e91b5b0c",
+      "dueAt": "2026-12-10T10:35:00.000Z",
+      "status": "scheduled"
+    },
+    {
+      "day": "04_thu",
+      "channel": "instagram",
+      "postId": "6b14f0a4b4760ec00e4a914f",
+      "dueAt": "2026-12-10T15:20:00.000Z",
+      "status": "scheduled"
+    },
+    {
+      "day": "04_thu",
+      "channel": "facebook",
+      "postId": "6b14f0acb4760ec00e4a938d",
+      "dueAt": "2026-12-10T17:45:00.000Z",
+      "status": "scheduled"
+    },
+    {
+      "day": "05_fri",
+      "channel": "tiktok",
+      "postId": "6b14f0b51c202fc1dc577dd2",
+      "dueAt": "2026-12-11T10:35:00.000Z",
+      "status": "scheduled"
+    },
+    {
+      "day": "05_fri",
+      "channel": "instagram",
+      "postId": "6b14f0bd1c202fc1dc577f66",
+      "dueAt": "2026-12-11T15:20:00.000Z",
+      "status": "scheduled"
+    },
+    {
+      "day": "05_fri",
+      "channel": "facebook",
+      "postId": "6b14f0c5b4760ec00e4a9b7a",
+      "dueAt": "2026-12-11T17:45:00.000Z",
+      "status": "scheduled"
+    },
+    {
+      "day": "06_sat",
+      "channel": "tiktok",
+      "postId": "6b14f0ce8f3fff7d72c02b35",
+      "dueAt": "2026-12-12T10:35:00.000Z",
+      "status": "scheduled"
+    },
+    {
+      "day": "06_sat",
+      "channel": "instagram",
+      "postId": "6b14f0d7917a597feb8e8d8c",
+      "dueAt": "2026-12-12T15:20:00.000Z",
+      "status": "scheduled"
+    },
+    {
+      "day": "06_sat",
+      "channel": "facebook",
+      "postId": "6b14f0df1c202fc1dc578aaa",
+      "dueAt": "2026-12-12T17:45:00.000Z",
+      "status": "scheduled"
+    },
+    {
+      "day": "07_sun",
+      "channel": "tiktok",
+      "postId": "6b14f0e8b4760ec00e4aa5df",
+      "dueAt": "2026-12-13T10:35:00.000Z",
+      "status": "scheduled"
+    },
+    {
+      "day": "07_sun",
+      "channel": "instagram",
+      "postId": "6b14f0f01835e1e9e91b7c19",
+      "dueAt": "2026-12-13T15:20:00.000Z",
+      "status": "scheduled"
+    },
+    {
+      "day": "07_sun",
+      "channel": "facebook",
+      "postId": "6b14f0f86f7991d6c515982e",
+      "dueAt": "2026-12-13T17:45:00.000Z",
+      "status": "scheduled"
+    }
+  ]
+}
