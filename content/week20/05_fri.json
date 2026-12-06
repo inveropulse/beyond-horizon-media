@@ -1,0 +1,86 @@
+{
+  "income": 41700,
+  "audio": "bed_02.wav",
+  "caption": "We spent R1 800 on New Year outfits nobody asked for. What does going home cost you in December?",
+  "hashtags": [
+    "#southafrica",
+    "#blacktax",
+    "#howwespend",
+    "#spendingbreakdown",
+    "#budgetingforsouthafricans"
+  ],
+  "theme": {
+    "bg": "#0E1525",
+    "fg": "#FFFFFF",
+    "muted": "#93A4C0",
+    "accent": "#3DDC97",
+    "rule": "#22304A",
+    "wordmark": "Beyond Horizon"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "Where our R41 700\ngoes when we go home\nfor December",
+      "footer": "South Africa"
+    },
+    {
+      "kind": "persona",
+      "title": "Living in Edenvale",
+      "body": "Him 35, her 33\nMarried, daughter (3)\nJobs: Aircraft maintenance technician & lab admin\nCombined net: R41 700 p/m (December)"
+    },
+    {
+      "kind": "line",
+      "title": "Rent",
+      "amount": "R11 500 p/m",
+      "includes": "2 bed apartment, parking, water",
+      "body": "We pay it in full even though we'll be away nineteen days."
+    },
+    {
+      "kind": "line",
+      "title": "Groceries",
+      "amount": "R5 400 p/m",
+      "includes": "Home groceries, and the food we take along",
+      "body": "Maize meal, oil, sugar, a 10 kg of chicken for my mother's kitchen."
+    },
+    {
+      "kind": "line",
+      "title": "Car",
+      "amount": "R5 600 p/m",
+      "includes": "Instalment on the Corolla, insurance, a service before the trip",
+      "body": "We service it every December before the N2. Never once on another month."
+    },
+    {
+      "kind": "line",
+      "title": "The trip",
+      "amount": "R4 800 p/m",
+      "includes": "Petrol, tolls, one night in Kokstad, snacks for a three year old",
+      "body": "1 400 km each way. She asks if we're there yet from Harrismith."
+    },
+    {
+      "kind": "line",
+      "title": "Gifts and clothes",
+      "amount": "R3 600 p/m",
+      "includes": "Presents for eleven cousins, outfits for the family photo",
+      "body": "R1 800 of it is New Year outfits. Nobody asked for them. We bought them anyway."
+    },
+    {
+      "kind": "line",
+      "title": "Everything else",
+      "amount": "R10 000 p/m",
+      "includes": "Black tax R3 000, stokvel R1 200, funeral policies R540, daycare R2 800, electricity, phone & fibre",
+      "body": "The stokvel pays out this month. The black tax goes out before we even leave."
+    },
+    {
+      "kind": "reckoning",
+      "title": "What's left",
+      "amount": "R800",
+      "body": "Out of R41 700. The trip is great. We still start January at R800."
+    },
+    {
+      "kind": "cta",
+      "title": "I stopped guessing",
+      "body": "I uploaded our statements to Beyond Horizon and tagged the December ones separately.\n\nWe thought the trip was the big number. It wasn't.\n\nNo bank login needed.",
+      "footer": "beyondhorizon.app — free to start"
+    }
+  ]
+}

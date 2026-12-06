@@ -1,0 +1,86 @@
+{
+  "income": 33800,
+  "audio": "bed_02.wav",
+  "caption": "We moved on a Saturday and ordered takeaways till Wednesday. Is that normal or just us?",
+  "hashtags": [
+    "#southafrica",
+    "#money",
+    "#spendingbreakdown",
+    "#howwespend",
+    "#budgetingforsouthafricans"
+  ],
+  "theme": {
+    "bg": "#0E1525",
+    "fg": "#FFFFFF",
+    "muted": "#93A4C0",
+    "accent": "#3DDC97",
+    "rule": "#22304A",
+    "wordmark": "Beyond Horizon"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "Where our R33 800\nwent the month\nwe moved house",
+      "footer": "South Africa"
+    },
+    {
+      "kind": "persona",
+      "title": "Living in Dundee",
+      "body": "Him 33, her 31\nMarried, one son (8)\nJobs: Truck mechanic & pharmacy cashier\nCombined net: R33 800 p/m"
+    },
+    {
+      "kind": "line",
+      "title": "Rent and deposit",
+      "amount": "R15 600 p/m",
+      "includes": "First month R7 800, deposit R7 800, 3 bed house with a yard",
+      "body": "The deposit is the part that hurts. We get it back one day, they say."
+    },
+    {
+      "kind": "line",
+      "title": "Groceries",
+      "amount": "R4 800 p/m",
+      "includes": "Spar, Boxer, and a lot of cleaning stuff",
+      "body": "Everything in the old pantry was half finished, so we bought it all twice."
+    },
+    {
+      "kind": "line",
+      "title": "Car and petrol",
+      "amount": "R4 600 p/m",
+      "includes": "Hilux instalment, petrol, the new longer drive",
+      "body": "The new house is 14 km further from his workshop. We did that sum after we signed."
+    },
+    {
+      "kind": "line",
+      "title": "Moving costs",
+      "amount": "R2 400 p/m",
+      "includes": "Bakkie hire R1 200, two helpers, boxes, curtain rails",
+      "body": "My brother-in-law said he would help. He helped with the braai."
+    },
+    {
+      "kind": "line",
+      "title": "Takeaways",
+      "amount": "R1 400 p/m",
+      "includes": "Wimpy, Chicken Licken, Debonairs, four nights",
+      "body": "The kitchen was in boxes. That's the reason. It's also five days of not looking for the pots."
+    },
+    {
+      "kind": "line",
+      "title": "Everything else",
+      "amount": "R4 400 p/m",
+      "includes": "Black tax R1 000, stokvel R500, funeral policies R420, prepaid electricity, phone & data, school transport",
+      "body": "Electricity here costs more than the old place. We found out on night two."
+    },
+    {
+      "kind": "reckoning",
+      "title": "What's left",
+      "amount": "R600",
+      "body": "Out of R33 800. R600 left and the new curtains still aren't up."
+    },
+    {
+      "kind": "cta",
+      "title": "I stopped guessing",
+      "body": "I uploaded our statements to Beyond Horizon and sorted the moving month from the normal month.\n\nThe takeaways line was the part we laughed at.\n\nNo bank login needed.",
+      "footer": "beyondhorizon.app — free to start"
+    }
+  ]
+}

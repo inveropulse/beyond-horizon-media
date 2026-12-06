@@ -1,0 +1,86 @@
+{
+  "income": 24200,
+  "audio": "bed_03.wav",
+  "caption": "R650 on a school bag with a cartoon character. He's used it twice. Be honest, what did you overspend on for school?",
+  "hashtags": [
+    "#southafrica",
+    "#salary",
+    "#spendingbreakdown",
+    "#backtoschool",
+    "#howispendmysalary"
+  ],
+  "theme": {
+    "bg": "#0E1525",
+    "fg": "#FFFFFF",
+    "muted": "#93A4C0",
+    "accent": "#3DDC97",
+    "rule": "#22304A",
+    "wordmark": "Beyond Horizon"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "What my son's\nGrade 1 start costs\non R24 200 p/m",
+      "footer": "South Africa"
+    },
+    {
+      "kind": "persona",
+      "title": "Living in Greytown",
+      "body": "Female, 36\nSingle mother, son (6) starting Grade 1\nJob: Receptionist, veterinary clinic\nNet salary: R24 200 p/m"
+    },
+    {
+      "kind": "line",
+      "title": "Rent",
+      "amount": "R6 000 p/m",
+      "includes": "2 bed cottage, water and refuse",
+      "body": "The cottage is a ten minute walk from his new school. That part I got right."
+    },
+    {
+      "kind": "line",
+      "title": "Groceries",
+      "amount": "R3 400 p/m",
+      "includes": "Checkers, school lunch box food, fruit",
+      "body": "He eats a full lunch box and then asks what's for supper."
+    },
+    {
+      "kind": "line",
+      "title": "School start-up",
+      "amount": "R4 350 p/m",
+      "includes": "Uniform R1 650, stationery R820, aftercare deposit R1 880",
+      "body": "The uniform list had a blazer. For a six-year-old. In Greytown."
+    },
+    {
+      "kind": "line",
+      "title": "Car and petrol",
+      "amount": "R3 300 p/m",
+      "includes": "Instalment on a 2018 Datsun GO, petrol, tyre",
+      "body": "I drive twice a day now. School run, then work, then school run."
+    },
+    {
+      "kind": "line",
+      "title": "Treats",
+      "amount": "R1 200 p/m",
+      "includes": "Cartoon school bag R650, lunch box set, a 'big boy' haircut",
+      "body": "The bag has been used twice. He was fine with the old one. I wasn't."
+    },
+    {
+      "kind": "line",
+      "title": "Everything else",
+      "amount": "R4 800 p/m",
+      "includes": "Black tax R900, stokvel R600, funeral policy R380, electricity, phone & wifi, car insurance",
+      "body": "The black tax goes to my aunt who raised me. She asked about his school shoes first."
+    },
+    {
+      "kind": "reckoning",
+      "title": "What's left",
+      "amount": "R1 150",
+      "body": "Out of R24 200. Next month the aftercare fee starts and this number gets smaller."
+    },
+    {
+      "kind": "cta",
+      "title": "I stopped guessing",
+      "body": "I uploaded my statement to Beyond Horizon and it grouped every school purchase together.\n\nThe bag was the only one I'd have denied.\n\nNo bank login needed.",
+      "footer": "beyondhorizon.app — free to start"
+    }
+  ]
+}

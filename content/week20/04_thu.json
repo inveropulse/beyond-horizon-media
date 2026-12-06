@@ -1,0 +1,86 @@
+{
+  "income": 26300,
+  "audio": "bed_01.wav",
+  "caption": "Twenty-two months to retirement and I still haven't stopped the cigarettes. What's your longest running bad habit?",
+  "hashtags": [
+    "#southafrica",
+    "#money",
+    "#salarybreakdown",
+    "#spendingbreakdown",
+    "#budgetingforsouthafricans"
+  ],
+  "theme": {
+    "bg": "#0E1525",
+    "fg": "#FFFFFF",
+    "muted": "#93A4C0",
+    "accent": "#3DDC97",
+    "rule": "#22304A",
+    "wordmark": "Beyond Horizon"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "How I spend my R26 300\np/m salary 22 months\nbefore I retire",
+      "footer": "South Africa"
+    },
+    {
+      "kind": "persona",
+      "title": "Living in De Aar",
+      "body": "Male, 63\nMarried, kids grown, one grandson (10) he helps with\nJob: Signal technician, Transnet\nNet salary: R26 300 p/m"
+    },
+    {
+      "kind": "line",
+      "title": "Bond",
+      "amount": "R5 400 p/m",
+      "includes": "3 bed house, four years left",
+      "body": "Four more years of this. Then the house is ours. I do this sum every month."
+    },
+    {
+      "kind": "line",
+      "title": "Medical aid",
+      "amount": "R4 600 p/m",
+      "includes": "Two people, hospital plan",
+      "body": "Gone up again in January. My wife's knee is why we don't drop it."
+    },
+    {
+      "kind": "line",
+      "title": "Groceries",
+      "amount": "R3 900 p/m",
+      "includes": "Pick n Pay, the butcher, Saturday braai meat",
+      "body": "She does the list. I do the meat. We're both over budget on my part."
+    },
+    {
+      "kind": "line",
+      "title": "Car and petrol",
+      "amount": "R2 900 p/m",
+      "includes": "Bakkie, petrol, a service due",
+      "body": "It has 310 000 km. It will outlive my contract."
+    },
+    {
+      "kind": "line",
+      "title": "Cigarettes and pub",
+      "amount": "R1 650 p/m",
+      "includes": "A pack a day, Friday with the guys",
+      "body": "I have quit twice. I'm not proud of this line. I know what it adds to."
+    },
+    {
+      "kind": "line",
+      "title": "Everything else",
+      "amount": "R5 300 p/m",
+      "includes": "Black tax R1 200 for grandson's school fees, funeral policies R760, stokvel R400, electricity, phone, DStv, church",
+      "body": "DStv R520 for the rugby. She says I could watch at the pub. Which costs more."
+    },
+    {
+      "kind": "reckoning",
+      "title": "What's left",
+      "amount": "R2 550",
+      "body": "Out of R26 300. My pension figure after 22 months is a number I don't want to look at yet."
+    },
+    {
+      "kind": "cta",
+      "title": "I stopped guessing",
+      "body": "I uploaded my statements to Beyond Horizon and the cigarettes showed up as one number.\n\nI had been counting it by the pack.\n\nNo bank login needed.",
+      "footer": "beyondhorizon.app — free to start"
+    }
+  ]
+}

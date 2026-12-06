@@ -1,0 +1,86 @@
+{
+  "income": 30200,
+  "audio": "bed_01.wav",
+  "caption": "I budgeted to keep R5 200 and kept R100. Which of your budget lines is pure fiction?",
+  "hashtags": [
+    "#southafrica",
+    "#salary",
+    "#budgeting",
+    "#spendingbreakdown",
+    "#howispendmysalary"
+  ],
+  "theme": {
+    "bg": "#0E1525",
+    "fg": "#FFFFFF",
+    "muted": "#93A4C0",
+    "accent": "#3DDC97",
+    "rule": "#22304A",
+    "wordmark": "Beyond Horizon"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "My R30 200 p/m:\nwhat I budgeted\nvs what I spent",
+      "footer": "South Africa"
+    },
+    {
+      "kind": "persona",
+      "title": "Living in Hoedspruit",
+      "body": "Female, 32\nSingle, no kids\nJob: Bookkeeper, safari lodge\nNet salary: R30 200 p/m"
+    },
+    {
+      "kind": "line",
+      "title": "Rent",
+      "amount": "R8 200 p/m",
+      "includes": "1 bed cottage near the lodge, water, refuse",
+      "body": "Budgeted R8 200. Actual R8 200. The only line I got right."
+    },
+    {
+      "kind": "line",
+      "title": "Car and petrol",
+      "amount": "R5 300 p/m",
+      "includes": "Instalment, petrol, insurance",
+      "body": "Budgeted R5 300. Actual R5 300. Fixed costs are easy to budget."
+    },
+    {
+      "kind": "line",
+      "title": "Groceries",
+      "amount": "R3 800 p/m",
+      "includes": "Woolies food, Checkers for the rest",
+      "body": "Budgeted R3 000. Actual R3 800. I wrote R3 000 and ignored the 'extras'."
+    },
+    {
+      "kind": "line",
+      "title": "Eating out",
+      "amount": "R3 700 p/m",
+      "includes": "Lunches, wine farm Sundays, delivery",
+      "body": "Budgeted R1 500. Actual R3 700. I wrote R1 500 and knew I was lying."
+    },
+    {
+      "kind": "line",
+      "title": "Clothes and online",
+      "amount": "R2 900 p/m",
+      "includes": "Sale shopping, one pair of boots, a few Shein orders",
+      "body": "Budgeted R800. Actual R2 900. The boots were R1 700. I'd do it again."
+    },
+    {
+      "kind": "line",
+      "title": "Everything else",
+      "amount": "R6 200 p/m",
+      "includes": "Black tax R1 500, stokvel R500, funeral policy R310, medical aid R1 900, electricity, phone & fibre",
+      "body": "I am a bookkeeper. I don't need to be told the arithmetic. Apparently I do."
+    },
+    {
+      "kind": "reckoning",
+      "title": "What's left",
+      "amount": "R100",
+      "body": "Out of R30 200. I budgeted R5 200 to keep. I kept R100."
+    },
+    {
+      "kind": "cta",
+      "title": "I stopped guessing",
+      "body": "I imported my statement into Beyond Horizon's budget and it put budget and actual side by side.\n\nI'm a bookkeeper. It still surprised me.\n\nNo bank login needed.",
+      "footer": "beyondhorizon.app — free to start"
+    }
+  ]
+}

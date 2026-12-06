@@ -1,0 +1,86 @@
+{
+  "income": 8400,
+  "audio": "bed_01.wav",
+  "caption": "I thought the lay-by was a one-off. It's been four months. What's the thing you keep telling yourself is temporary?",
+  "hashtags": [
+    "#southafrica",
+    "#salary",
+    "#howispendmysalary",
+    "#budgetingforsouthafricans",
+    "#spendingbreakdown"
+  ],
+  "theme": {
+    "bg": "#0E1525",
+    "fg": "#FFFFFF",
+    "muted": "#93A4C0",
+    "accent": "#3DDC97",
+    "rule": "#22304A",
+    "wordmark": "Beyond Horizon"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "How I spend\nmy R8 400\np/m salary",
+      "footer": "South Africa"
+    },
+    {
+      "kind": "persona",
+      "title": "Living in Delmas",
+      "body": "Female, 25\nSingle, one baby boy (8 months)\nJob: Packer, chicken processing plant\nNet salary: R8 400 p/m"
+    },
+    {
+      "kind": "line",
+      "title": "Rent",
+      "amount": "R2 300 p/m",
+      "includes": "Backyard room, shared tap, electricity is separate",
+      "body": "The landlord is kind. The room is small. My son's cot takes up half of it."
+    },
+    {
+      "kind": "line",
+      "title": "Groceries",
+      "amount": "R1 900 p/m",
+      "includes": "Maize meal, chicken feet, formula, nappies",
+      "body": "Formula and nappies are R780 of this. The food I eat myself is whatever is left."
+    },
+    {
+      "kind": "line",
+      "title": "Taxi fare",
+      "amount": "R1 350 p/m",
+      "includes": "To the plant and back, 22 days, plus clinic trips",
+      "body": "The 04:30 taxi is R31 each way. The clinic trips are extra."
+    },
+    {
+      "kind": "line",
+      "title": "Black tax",
+      "amount": "R800 p/m",
+      "includes": "My mother in Cato Ridge, sent on the 1st",
+      "body": "She never asks. That's why it's on the 1st."
+    },
+    {
+      "kind": "line",
+      "title": "Lay-by",
+      "amount": "R650 p/m",
+      "includes": "Sneakers I wanted and a weave I didn't need",
+      "body": "I told myself one payment. It's month four. I'm not proud of this one."
+    },
+    {
+      "kind": "line",
+      "title": "Everything else",
+      "amount": "R1 130 p/m",
+      "includes": "Prepaid electricity, funeral policy, stokvel, airtime & data",
+      "body": "Funeral policy R180, stokvel R300. Those two I never skip, even in a bad month."
+    },
+    {
+      "kind": "reckoning",
+      "title": "What's left",
+      "amount": "R270",
+      "body": "Out of R8 400. R270 is not a cushion. It is one taxi week with a delay."
+    },
+    {
+      "kind": "cta",
+      "title": "I stopped guessing",
+      "body": "I uploaded my statement to Beyond Horizon and it sorted every transaction for me.\n\nSeeing the lay-by next to the formula was a lot.\n\nNo bank login needed.",
+      "footer": "beyondhorizon.app — free to start"
+    }
+  ]
+}
