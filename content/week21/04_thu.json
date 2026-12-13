@@ -1,0 +1,86 @@
+{
+  "income": 15900,
+  "audio": "bed_01.wav",
+  "caption": "Single parents, is R3 600 on groceries for three about right or am I overspending?",
+  "hashtags": [
+    "#southafrica",
+    "#money",
+    "#howispendmysalary",
+    "#salarybreakdown",
+    "#livingcostsSA"
+  ],
+  "theme": {
+    "bg": "#0E1525",
+    "fg": "#FFFFFF",
+    "muted": "#93A4C0",
+    "accent": "#3DDC97",
+    "rule": "#22304A",
+    "wordmark": "Beyond Horizon"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "How I raise two girls\non R15 900\np/m",
+      "footer": "South Africa"
+    },
+    {
+      "kind": "persona",
+      "title": "Living in Ulundi",
+      "body": "Male, 42\nSingle father, daughters (9 and 13)\nJob: Bus driver, municipal service\nNet salary: R15 900 p/m"
+    },
+    {
+      "kind": "line",
+      "title": "Rent",
+      "amount": "R3 400 p/m",
+      "includes": "Two-bed flat, water",
+      "body": "The girls share a room. The 13-year-old has opinions about it."
+    },
+    {
+      "kind": "line",
+      "title": "Groceries",
+      "amount": "R3 600 p/m",
+      "includes": "Shoprite, bulk rice and maize meal, fruit when it's cheap",
+      "body": "I cook for four on weekends so there's food for Monday."
+    },
+    {
+      "kind": "line",
+      "title": "School costs",
+      "amount": "R1 700 p/m",
+      "includes": "Shoes, stationery, trip levy, uniform top-ups",
+      "body": "Someone always outgrows something in the same month."
+    },
+    {
+      "kind": "line",
+      "title": "Childminder",
+      "amount": "R1 300 p/m",
+      "includes": "Neighbour, till I'm back from the late route",
+      "body": "R1 300 and she gives them supper. I'd pay double."
+    },
+    {
+      "kind": "line",
+      "title": "Data & airtime",
+      "amount": "R900 p/m",
+      "includes": "Two phones and a bundle that disappears",
+      "body": "I said R300. She has a phone I bought 'for emergencies'."
+    },
+    {
+      "kind": "line",
+      "title": "Everything else",
+      "amount": "R3 380 p/m",
+      "includes": "Electricity R900, Taxi to the depot R700, Funeral policy R380, Stokvel R400, Black tax R1 000",
+      "body": "The funeral policy covers all three of us. It's the one bill I pay first and read least."
+    },
+    {
+      "kind": "reckoning",
+      "title": "What's left",
+      "amount": "R1 620",
+      "body": "Out of R15 900. About R50 a day for the whole house."
+    },
+    {
+      "kind": "cta",
+      "title": "I stopped guessing",
+      "body": "I uploaded my statement to Beyond Horizon and the data bundles showed up as one repeating charge.\n\nI hadn't seen it as a number before.\n\nNo bank login needed.",
+      "footer": "beyondhorizon.app — free to start"
+    }
+  ]
+}

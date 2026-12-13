@@ -1,0 +1,86 @@
+{
+  "income": 44000,
+  "audio": "bed_03.wav",
+  "caption": "We split 60/40 by what we earn. Does that seem fair, or should it be 50/50?",
+  "hashtags": [
+    "#southafrica",
+    "#money",
+    "#howispendmysalary",
+    "#salarybreakdown",
+    "#budgetingforsouthafricans"
+  ],
+  "theme": {
+    "bg": "#0E1525",
+    "fg": "#FFFFFF",
+    "muted": "#93A4C0",
+    "accent": "#3DDC97",
+    "rule": "#22304A",
+    "wordmark": "Beyond Horizon"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "How we split\nour R44 000\ncombined income",
+      "footer": "South Africa"
+    },
+    {
+      "kind": "persona",
+      "title": "Living in Bryanston",
+      "body": "Him 33, her 30\nLiving together, not married\nJobs: Systems analyst & physiotherapist\nCombined net: R44 000 p/m (R26 000 and R18 000)"
+    },
+    {
+      "kind": "line",
+      "title": "Rent",
+      "amount": "R13 800 p/m",
+      "includes": "2 bed apartment, water, parking",
+      "body": "We split it about 60/40, the same as our salaries."
+    },
+    {
+      "kind": "line",
+      "title": "Groceries",
+      "amount": "R5 200 p/m",
+      "includes": "Woolies for him, Checkers when she shops",
+      "body": "Same trolley, two different opinions about oats."
+    },
+    {
+      "kind": "line",
+      "title": "Eating out",
+      "amount": "R4 800 p/m",
+      "includes": "Dinners, brunch, Uber Eats",
+      "body": "I told her R2 500. It was R4 800. She had the statement open."
+    },
+    {
+      "kind": "line",
+      "title": "Car instalments",
+      "amount": "R5 800 p/m",
+      "includes": "Two cars",
+      "body": "His is on its last year. Hers has three years left."
+    },
+    {
+      "kind": "line",
+      "title": "Black tax",
+      "amount": "R3 500 p/m",
+      "includes": "His R2 000 and her R1 500, from our own halves",
+      "body": "We keep it out of the joint account on purpose. It's easier on both of us."
+    },
+    {
+      "kind": "line",
+      "title": "Everything else",
+      "amount": "R8 320 p/m",
+      "includes": "Petrol R2 600, Car insurance R1 900, Electricity R1 100, Fibre & phones R1 300, Funeral policies R520, Stokvel R900",
+      "body": "Neither of us does the maths on everything else. It's R8 320 of things that just leave."
+    },
+    {
+      "kind": "reckoning",
+      "title": "What's left",
+      "amount": "R2 580",
+      "body": "Out of R44 000. On paper we're fine. In practice it's one car repair away from an argument."
+    },
+    {
+      "kind": "cta",
+      "title": "We stopped guessing",
+      "body": "We uploaded our statements to Beyond Horizon and sorted every transaction.\n\nThe eating out number started a conversation.\n\nNo bank login needed.",
+      "footer": "beyondhorizon.app — free to start"
+    }
+  ]
+}

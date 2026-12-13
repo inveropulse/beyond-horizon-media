@@ -1,0 +1,86 @@
+{
+  "income": 33400,
+  "audio": "bed_02.wav",
+  "caption": "Four weddings in six weeks and a bank balance that noticed. How many invitations do you say yes to?",
+  "hashtags": [
+    "#southafrica",
+    "#money",
+    "#salarybreakdown",
+    "#livingcostsSA",
+    "#spendingbreakdown"
+  ],
+  "theme": {
+    "bg": "#0E1525",
+    "fg": "#FFFFFF",
+    "muted": "#93A4C0",
+    "accent": "#3DDC97",
+    "rule": "#22304A",
+    "wordmark": "Beyond Horizon"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "What four weddings\nreally cost us on\nR33 400 p/m",
+      "footer": "South Africa"
+    },
+    {
+      "kind": "persona",
+      "title": "Living in Randfontein",
+      "body": "Him 37, her 34\nMarried, no kids\nJobs: Boilermaker & salon receptionist\nCombined net: R33 400 p/m"
+    },
+    {
+      "kind": "line",
+      "title": "Rent",
+      "amount": "R8 200 p/m",
+      "includes": "3 bed house, water",
+      "body": "It's more space than two people need. We keep saying we'll downsize after the kids. There are no kids yet."
+    },
+    {
+      "kind": "line",
+      "title": "Wedding outfits",
+      "amount": "R2 800 p/m",
+      "includes": "Two dresses, one suit, shoes",
+      "body": "His R1 900 suit has been worn once. It has four more weddings to go."
+    },
+    {
+      "kind": "line",
+      "title": "Travel to weddings",
+      "amount": "R3 100 p/m",
+      "includes": "Petrol and tolls: Rustenburg, Bloemfontein, a Durban weekend",
+      "body": "Nobody warns you that the invitation is the cheap part."
+    },
+    {
+      "kind": "line",
+      "title": "Gifts & contributions",
+      "amount": "R2 400 p/m",
+      "includes": "Three couple gifts, one committee levy",
+      "body": "His cousin's committee asked for R800. You don't say no to a committee."
+    },
+    {
+      "kind": "line",
+      "title": "Groceries",
+      "amount": "R4 200 p/m",
+      "includes": "Checkers, plus braai meat on Saturdays",
+      "body": "We eat at home more in December to make up for the weddings. It does not make up for it."
+    },
+    {
+      "kind": "line",
+      "title": "Everything else",
+      "amount": "R11 180 p/m",
+      "includes": "Car instalment R4 600, Black tax R1 500, Car insurance R1 100, Electricity R1 300, Phone & fibre R1 400, Funeral policies R480, Stokvel R800",
+      "body": "The stokvel pays out in January. We've already spent it twice in our heads."
+    },
+    {
+      "kind": "reckoning",
+      "title": "What's left",
+      "amount": "R1 520",
+      "body": "Out of R33 400. Weddings are the reason it's not more."
+    },
+    {
+      "kind": "cta",
+      "title": "I stopped guessing",
+      "body": "I uploaded our statements to Beyond Horizon and tagged the wedding spend on its own.\n\nWe thought it was petrol. It was the outfits.\n\nNo bank login needed.",
+      "footer": "beyondhorizon.app — free to start"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "income": 8700,
+  "audio": "bed_01.wav",
+  "caption": "The R900 on parcels is the one I'd hide if I could. Be honest, what's your 'I didn't need that' number?",
+  "hashtags": [
+    "#southafrica",
+    "#salary",
+    "#howispendmysalary",
+    "#spendingbreakdown",
+    "#budgetingforsouthafricans"
+  ],
+  "theme": {
+    "bg": "#0E1525",
+    "fg": "#FFFFFF",
+    "muted": "#93A4C0",
+    "accent": "#3DDC97",
+    "rule": "#22304A",
+    "wordmark": "Beyond Horizon"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "How I spend\nmy R8 700\np/m salary",
+      "footer": "South Africa"
+    },
+    {
+      "kind": "persona",
+      "title": "Living in Sebokeng",
+      "body": "Female, 24\nSingle, no kids\nJob: Laundromat attendant, shift work\nNet salary: R8 700 p/m"
+    },
+    {
+      "kind": "line",
+      "title": "Rent",
+      "amount": "R1 800 p/m",
+      "includes": "Backroom in Zone 14, shared yard tap",
+      "body": "R1 800 for a room and a plug point. The landlord reads the meter himself."
+    },
+    {
+      "kind": "line",
+      "title": "Taxi fare",
+      "amount": "R1 650 p/m",
+      "includes": "22 days, R75 return to Vereeniging",
+      "body": "The fare went up in October. My salary did not."
+    },
+    {
+      "kind": "line",
+      "title": "Groceries",
+      "amount": "R1 400 p/m",
+      "includes": "Mielie meal, rice, chicken feet, tinned fish",
+      "body": "Month-end shop is R900. The other R500 is bread and eggs I forgot."
+    },
+    {
+      "kind": "line",
+      "title": "Black tax",
+      "amount": "R1 500 p/m",
+      "includes": "My mom's electricity, my brother's school shoes",
+      "body": "I send it the day I get paid, before I can talk myself out of it."
+    },
+    {
+      "kind": "line",
+      "title": "Online parcels",
+      "amount": "R900 p/m",
+      "includes": "Temu and Shein, mostly",
+      "body": "Seventeen parcels. I counted. I needed maybe two of them."
+    },
+    {
+      "kind": "line",
+      "title": "Everything else",
+      "amount": "R1 150 p/m",
+      "includes": "Airtime & data R400, Prepaid electricity R350, Funeral policy R150, Stokvel R250",
+      "body": "The funeral policy and stokvel are the two I'd never cancel. Everything else I'd argue about."
+    },
+    {
+      "kind": "reckoning",
+      "title": "What's left",
+      "amount": "R300",
+      "body": "Out of R8 700. That's about R10 a day until payday."
+    },
+    {
+      "kind": "cta",
+      "title": "I stopped guessing",
+      "body": "I uploaded my statement to Beyond Horizon and it sorted every transaction.\n\nI found out the parcels weren't one-offs.\n\nNo bank login needed.",
+      "footer": "beyondhorizon.app — free to start"
+    }
+  ]
+}

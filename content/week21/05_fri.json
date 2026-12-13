@@ -1,0 +1,86 @@
+{
+  "income": 23400,
+  "audio": "bed_02.wav",
+  "caption": "The coffee shop line is mine. What's the 'research' you spend on?",
+  "hashtags": [
+    "#southafrica",
+    "#salary",
+    "#spendingbreakdown",
+    "#howispendmysalary",
+    "#budgetingforsouthafricans"
+  ],
+  "theme": {
+    "bg": "#0E1525",
+    "fg": "#FFFFFF",
+    "muted": "#93A4C0",
+    "accent": "#3DDC97",
+    "rule": "#22304A",
+    "wordmark": "Beyond Horizon"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "How I spend my R23 400\np/m: salary plus\nweekend baking",
+      "footer": "South Africa"
+    },
+    {
+      "kind": "persona",
+      "title": "Living in Ixopo",
+      "body": "Female, 29\nSingle, no kids\nJob: Clinic data capturer, plus baking\nTake-home: R17 600 salary + R5 800 baking sales"
+    },
+    {
+      "kind": "line",
+      "title": "Rent",
+      "amount": "R4 800 p/m",
+      "includes": "Cottage in the garden of a family friend",
+      "body": "I pay it on the 1st. I don't like being the tenant who's late."
+    },
+    {
+      "kind": "line",
+      "title": "Baking costs",
+      "amount": "R1 900 p/m",
+      "includes": "Butter, flour, packaging, boxes",
+      "body": "Butter doubled in price. I did not adjust my prices. I should have."
+    },
+    {
+      "kind": "line",
+      "title": "Groceries",
+      "amount": "R2 700 p/m",
+      "includes": "Pick n Pay, plus a lot of eggs",
+      "body": "Half of what's in the cupboard is for orders."
+    },
+    {
+      "kind": "line",
+      "title": "Car instalment",
+      "amount": "R3 900 p/m",
+      "includes": "2021 Suzuki Swift, 22 months left",
+      "body": "I deliver orders in it, so it's a business expense that I pay out of my own account."
+    },
+    {
+      "kind": "line",
+      "title": "Coffee shops",
+      "amount": "R1 400 p/m",
+      "includes": "Lattes and scones, in other bakeries",
+      "body": "I call it market research. It is mostly scones."
+    },
+    {
+      "kind": "line",
+      "title": "Everything else",
+      "amount": "R6 360 p/m",
+      "includes": "Petrol R1 800, Car insurance R950, Electricity R700, Phone & data R550, Funeral policy R260, Stokvel R600, Black tax R1 500",
+      "body": "Black tax and the stokvel both go out on the 25th. It's a good day not to look."
+    },
+    {
+      "kind": "reckoning",
+      "title": "What's left",
+      "amount": "R2 340",
+      "body": "Out of R23 400. The baking pays for the car, not for me."
+    },
+    {
+      "kind": "cta",
+      "title": "I stopped guessing",
+      "body": "I uploaded my statement to Beyond Horizon and found out how much of the baking money was already spent before I touched it.\n\nNo bank login needed.",
+      "footer": "beyondhorizon.app — free to start"
+    }
+  ]
+}

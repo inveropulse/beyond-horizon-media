@@ -1,0 +1,86 @@
+{
+  "income": 5900,
+  "audio": "bed_01.wav",
+  "caption": "R150 left and I still bought the scratch card. What do you keep, no matter how tight it gets?",
+  "hashtags": [
+    "#southafrica",
+    "#salary",
+    "#spendingbreakdown",
+    "#howispendmysalary",
+    "#livingcostsSA"
+  ],
+  "theme": {
+    "bg": "#0E1525",
+    "fg": "#FFFFFF",
+    "muted": "#93A4C0",
+    "accent": "#3DDC97",
+    "rule": "#22304A",
+    "wordmark": "Beyond Horizon"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "How I live on\nmy R5 900\np/m income",
+      "footer": "South Africa"
+    },
+    {
+      "kind": "persona",
+      "title": "Living in Mount Frere",
+      "body": "Female, 33\nSingle mother, three children (3, 8 and 11)\nIncome: child support grants plus piecework\nTotal: R5 900 p/m"
+    },
+    {
+      "kind": "line",
+      "title": "Groceries",
+      "amount": "R2 400 p/m",
+      "includes": "Maize meal, samp, beans, eggs, cooking oil",
+      "body": "Chicken is for the end of the month, if there is an end-of-the-month left."
+    },
+    {
+      "kind": "line",
+      "title": "Rent",
+      "amount": "R900 p/m",
+      "includes": "Two rooms in the yard behind my aunt's house",
+      "body": "She doesn't push me. I pay it anyway."
+    },
+    {
+      "kind": "line",
+      "title": "School costs",
+      "amount": "R600 p/m",
+      "includes": "Shoes, stationery, trip money",
+      "body": "Fees are exempt. Shoes and stationery are not."
+    },
+    {
+      "kind": "line",
+      "title": "Black tax",
+      "amount": "R400 p/m",
+      "includes": "Transport for my gogo's clinic visits",
+      "body": "It's two taxi trips a month. I won't skip it."
+    },
+    {
+      "kind": "line",
+      "title": "Lotto & scratch cards",
+      "amount": "R200 p/m",
+      "includes": "Two scratch cards a week, one Lotto",
+      "body": "The only R200 that's mine. I know the odds."
+    },
+    {
+      "kind": "line",
+      "title": "Everything else",
+      "amount": "R1 250 p/m",
+      "includes": "Prepaid electricity R450, Taxi fares R350, Airtime R150, Funeral policy R100, Stokvel R200",
+      "body": "The stokvel pays out in March. It's the only plan I have for the new school year."
+    },
+    {
+      "kind": "reckoning",
+      "title": "What's left",
+      "amount": "R150",
+      "body": "Out of R5 900. That's R5 a day."
+    },
+    {
+      "kind": "cta",
+      "title": "I stopped guessing",
+      "body": "I uploaded my statement to Beyond Horizon and it sorted every transaction, even the small ones.\n\nSeeing R200 as a number made me look at it.\n\nNo bank login needed.",
+      "footer": "beyondhorizon.app — free to start"
+    }
+  ]
+}
