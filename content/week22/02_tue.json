@@ -1,0 +1,86 @@
+{
+  "income": 37200,
+  "audio": "bed_02.wav",
+  "caption": "We still pay city power R1 100 after installing solar. Did yours really cut your bill?",
+  "hashtags": [
+    "#southafrica",
+    "#money",
+    "#howwespend",
+    "#spendingbreakdown",
+    "#livingcostsSA"
+  ],
+  "theme": {
+    "bg": "#0E1525",
+    "fg": "#FFFFFF",
+    "muted": "#93A4C0",
+    "accent": "#3DDC97",
+    "rule": "#22304A",
+    "wordmark": "Beyond Horizon"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "What our solar\nreally costs us on\nR37 200 p/m",
+      "footer": "South Africa"
+    },
+    {
+      "kind": "persona",
+      "title": "Living in Germiston",
+      "body": "Him 39, her 37\nMarried, two kids (6 and 3)\nJobs: Rail signal technician & school admin clerk\nHousehold net income: R37 200 p/m"
+    },
+    {
+      "kind": "line",
+      "title": "Bond",
+      "amount": "R9 800 p/m",
+      "includes": "3 bed in Germiston, rates and levies included",
+      "body": "We bought before the kids. It's the only number in this budget that doesn't change."
+    },
+    {
+      "kind": "line",
+      "title": "Groceries",
+      "amount": "R7 400 p/m",
+      "includes": "Two adults, two kids, one fussy eater",
+      "body": "He eats only four things and they're all the expensive ones."
+    },
+    {
+      "kind": "line",
+      "title": "Car instalment",
+      "amount": "R4 300 p/m",
+      "includes": "Her Corolla Cross, 26 months left",
+      "body": "I use it for school runs, he takes the bakkie to the depot."
+    },
+    {
+      "kind": "line",
+      "title": "School and aftercare",
+      "amount": "R3 900 p/m",
+      "includes": "Grade R fees, aftercare, stationery",
+      "body": "Aftercare is R1 600 of this. It's the price of two incomes."
+    },
+    {
+      "kind": "line",
+      "title": "Solar loan",
+      "amount": "R3 150 p/m",
+      "includes": "Inverter, 10 panels, two batteries, 54 months",
+      "body": "We did it for load shedding. I'd still do it, but I'd read the paperwork twice."
+    },
+    {
+      "kind": "line",
+      "title": "Everything else",
+      "amount": "R7 000 p/m",
+      "includes": "Medical aid, petrol, car insurance, black tax, city power, fibre, funeral policy, stokvel",
+      "body": "We still pay city power R1 100 a month. Solar was supposed to end that. It didn't, because the geyser is old."
+    },
+    {
+      "kind": "reckoning",
+      "title": "What's left",
+      "amount": "R1 650",
+      "body": "Out of R37 200. On paper we're fine. In practice the solar still has 54 months to run."
+    },
+    {
+      "kind": "cta",
+      "title": "I stopped guessing",
+      "body": "We uploaded three months of statements to Beyond Horizon and it sorted every transaction for us.\n\nThe city power number was the one we argued about.\n\nNo bank login needed.",
+      "footer": "beyondhorizon.app — free to start"
+    }
+  ]
+}

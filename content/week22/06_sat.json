@@ -1,0 +1,86 @@
+{
+  "income": 46300,
+  "audio": "bed_03.wav",
+  "caption": "I earn more than I ever expected to and I'm still down to R1 100 by the 25th. Is that just life or is it me?",
+  "hashtags": [
+    "#southafrica",
+    "#salary",
+    "#salarybreakdown",
+    "#spendingbreakdown",
+    "#blacktax"
+  ],
+  "theme": {
+    "bg": "#0E1525",
+    "fg": "#FFFFFF",
+    "muted": "#93A4C0",
+    "accent": "#3DDC97",
+    "rule": "#22304A",
+    "wordmark": "Beyond Horizon"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "R46 300 p/m and\nstill R1 100 left\non the 25th",
+      "footer": "South Africa"
+    },
+    {
+      "kind": "persona",
+      "title": "Living in Westville",
+      "body": "Female, 34\nSingle, no kids\nJob: Production manager, pharmaceutical plant\nNet salary: R46 300 p/m"
+    },
+    {
+      "kind": "line",
+      "title": "Rent",
+      "amount": "R12 400 p/m",
+      "includes": "2 bed in Westville, parking, water",
+      "body": "I could pay R8 500 further out. I'd rather have a ten minute commute."
+    },
+    {
+      "kind": "line",
+      "title": "Black tax",
+      "amount": "R5 000 p/m",
+      "includes": "My mom's house, my brother's second year at UKZN",
+      "body": "It isn't a choice. It goes out on the 1st and I don't look at it."
+    },
+    {
+      "kind": "line",
+      "title": "Eating out",
+      "amount": "R4 200 p/m",
+      "includes": "Work lunches, Sunday brunch, delivery apps",
+      "body": "I told myself R2 000. It was R4 200. This is the number I'd rather not show you."
+    },
+    {
+      "kind": "line",
+      "title": "Groceries",
+      "amount": "R4 000 p/m",
+      "includes": "One person, a lot of fresh produce",
+      "body": "Half of it gets thrown out on a Thursday."
+    },
+    {
+      "kind": "line",
+      "title": "Car instalment",
+      "amount": "R6 200 p/m",
+      "includes": "2022 Tucson, 40 months left",
+      "body": "I own the idea of a car. The bank owns the car."
+    },
+    {
+      "kind": "line",
+      "title": "Everything else",
+      "amount": "R13 400 p/m",
+      "includes": "Medical aid, petrol, car insurance, electricity, fibre, gym, funeral policy, stokvel, retirement annuity",
+      "body": "Nine items I never think about on their own. Together they're nearly a third of what I earn."
+    },
+    {
+      "kind": "reckoning",
+      "title": "What's left",
+      "amount": "R1 100",
+      "body": "Out of R46 300. R1 100 until payday. I earn more than I ever thought I would, and I still run short."
+    },
+    {
+      "kind": "cta",
+      "title": "I stopped guessing",
+      "body": "I uploaded three months of statements to Beyond Horizon and it sorted every transaction for me.\n\nThe eating out number was the one that got me.\n\nNo bank login needed.",
+      "footer": "beyondhorizon.app — free to start"
+    }
+  ]
+}

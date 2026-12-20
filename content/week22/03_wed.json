@@ -1,0 +1,86 @@
+{
+  "income": 16350,
+  "audio": "bed_03.wav",
+  "caption": "R700 on betting slips while I owe two mashonisas. Be honest, what do you tell yourself is entertainment?",
+  "hashtags": [
+    "#southafrica",
+    "#debt",
+    "#debtfreesa",
+    "#spendingbreakdown",
+    "#howispendmysalary"
+  ],
+  "theme": {
+    "bg": "#0E1525",
+    "fg": "#FFFFFF",
+    "muted": "#93A4C0",
+    "accent": "#3DDC97",
+    "rule": "#22304A",
+    "wordmark": "Beyond Horizon"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "How I'm clearing\nR27 000 owed to\nmashonisas on\nR16 350 p/m",
+      "footer": "South Africa"
+    },
+    {
+      "kind": "persona",
+      "title": "Living in Alexandra",
+      "body": "Male, 31\nSingle, no kids\nJob: Forklift driver, distribution centre\nNet salary: R16 350 p/m"
+    },
+    {
+      "kind": "line",
+      "title": "Mashonisa repayments",
+      "amount": "R3 400 p/m",
+      "includes": "Two loans, paid on the 25th and the 26th",
+      "body": "I borrowed R6 000 in March for my sister's funeral. I'm still paying, and the amount owed keeps changing."
+    },
+    {
+      "kind": "line",
+      "title": "Rent",
+      "amount": "R2 800 p/m",
+      "includes": "Room in a yard in Alex, water included",
+      "body": "Close to the Marlboro taxis, which matters at 05:00."
+    },
+    {
+      "kind": "line",
+      "title": "Groceries",
+      "amount": "R1 900 p/m",
+      "includes": "Cooked mostly on Sundays",
+      "body": "I cook one pot and eat it for four days. The fifth day is a Kota."
+    },
+    {
+      "kind": "line",
+      "title": "Black tax",
+      "amount": "R1 500 p/m",
+      "includes": "My mom's rent in Tembisa, my brother's school shoes",
+      "body": "They don't know about the loans. I keep them separate in my head."
+    },
+    {
+      "kind": "line",
+      "title": "Taxi fare",
+      "amount": "R1 450 p/m",
+      "includes": "Alex to the depot, return, with a Friday lift",
+      "body": "The fare went up in January and nobody told me until the driver did."
+    },
+    {
+      "kind": "line",
+      "title": "Everything else",
+      "amount": "R4 850 p/m",
+      "includes": "Stokvel, betting, phone contract, funeral policy, electricity, airtime",
+      "body": "R700 of this is betting slips on weekends. I tell myself it's entertainment. It's the one number I round down."
+    },
+    {
+      "kind": "reckoning",
+      "title": "What's left",
+      "amount": "R450",
+      "body": "Out of R16 350. About R15 a day, and the loans don't wait for payday."
+    },
+    {
+      "kind": "cta",
+      "title": "I stopped guessing",
+      "body": "I uploaded my statement to Beyond Horizon and it grouped the repayments together for the first time.\n\nSeeing them as one number is a different feeling.\n\nNo bank login needed.",
+      "footer": "beyondhorizon.app — free to start"
+    }
+  ]
+}

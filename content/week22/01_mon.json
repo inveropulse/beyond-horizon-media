@@ -1,0 +1,86 @@
+{
+  "income": 9100,
+  "audio": "bed_01.wav",
+  "caption": "R400 of layby on sneakers I didn't need, while he outgrows his shoes. What's your most pointless layby?",
+  "hashtags": [
+    "#southafrica",
+    "#salary",
+    "#howispendmysalary",
+    "#spendingbreakdown",
+    "#budgetingforsouthafricans"
+  ],
+  "theme": {
+    "bg": "#0E1525",
+    "fg": "#FFFFFF",
+    "muted": "#93A4C0",
+    "accent": "#3DDC97",
+    "rule": "#22304A",
+    "wordmark": "Beyond Horizon"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "How I spend\nmy R9 100\np/m salary",
+      "footer": "South Africa"
+    },
+    {
+      "kind": "persona",
+      "title": "Living in Soshanguve",
+      "body": "Female, 26\nSingle, son (2)\nJob: Picker, online retail warehouse\nNet salary: R9 100 p/m"
+    },
+    {
+      "kind": "line",
+      "title": "Rent",
+      "amount": "R2 200 p/m",
+      "includes": "Backyard room, shared tap, landlord's yard",
+      "body": "It's one room for the two of us. His toys live under my bed and my shoes live on top of it."
+    },
+    {
+      "kind": "line",
+      "title": "Taxi fare",
+      "amount": "R1 650 p/m",
+      "includes": "Soshanguve to the warehouse and back, six days",
+      "body": "Shifts start at 06:00, so I'm at the rank by 04:30. The fare is the same whether I'm sleepy or not."
+    },
+    {
+      "kind": "line",
+      "title": "Groceries",
+      "amount": "R1 500 p/m",
+      "includes": "Maize meal, chicken feet, nappies, milk",
+      "body": "Nappies alone are R380. I stopped counting them as groceries and started counting them as rent."
+    },
+    {
+      "kind": "line",
+      "title": "Crèche",
+      "amount": "R1 400 p/m",
+      "includes": "Fees plus R150 for the transport lady",
+      "body": "Without it I can't work. With it I work to pay for it. I know."
+    },
+    {
+      "kind": "line",
+      "title": "Black tax",
+      "amount": "R800 p/m",
+      "includes": "My mother in Mokopane, her electricity",
+      "body": "I send it on the 26th so it's gone before I can think about it."
+    },
+    {
+      "kind": "line",
+      "title": "Everything else",
+      "amount": "R1 300 p/m",
+      "includes": "Prepaid electricity, data, funeral policy, stokvel, a layby on sneakers",
+      "body": "R400 of this is a layby on sneakers I didn't need. I paid R200 a week for two months and now I feel I have to finish it."
+    },
+    {
+      "kind": "reckoning",
+      "title": "What's left",
+      "amount": "R250",
+      "body": "Out of R9 100. That's about R8 a day until payday. I check my balance more than I check my son's temperature."
+    },
+    {
+      "kind": "cta",
+      "title": "I stopped guessing",
+      "body": "I uploaded my statement to Beyond Horizon and it sorted every transaction for me.\n\nThe sneakers were sitting in 'Other' for months.\n\nNo bank login needed.",
+      "footer": "beyondhorizon.app — free to start"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "income": 19300,
+  "audio": "bed_01.wav",
+  "caption": "R2 700 a month for a lens I use twice. What's the gear, or the thing, that you're still paying off?",
+  "hashtags": [
+    "#southafrica",
+    "#money",
+    "#howispendmysalary",
+    "#spendingbreakdown",
+    "#budgetingforsouthafricans"
+  ],
+  "theme": {
+    "bg": "#0E1525",
+    "fg": "#FFFFFF",
+    "muted": "#93A4C0",
+    "accent": "#3DDC97",
+    "rule": "#22304A",
+    "wordmark": "Beyond Horizon"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "How I spend my\nR19 300 average\nmonth as a\nfreelance photographer",
+      "footer": "South Africa"
+    },
+    {
+      "kind": "persona",
+      "title": "Living in Tongaat",
+      "body": "Male, 35\nMarried, daughter (4)\nJob: Freelance photographer, weddings and events\nAverage net income: R19 300 p/m"
+    },
+    {
+      "kind": "line",
+      "title": "Rent",
+      "amount": "R5 400 p/m",
+      "includes": "2 bed flat in Tongaat, water",
+      "body": "December is wedding season. January is when I remember how rent works."
+    },
+    {
+      "kind": "line",
+      "title": "Car and petrol",
+      "amount": "R3 300 p/m",
+      "includes": "Bakkie instalment, fuel, tyres",
+      "body": "I drive 1 400 km a month to shoot. It's the biggest part of my income and my costs."
+    },
+    {
+      "kind": "line",
+      "title": "Groceries",
+      "amount": "R3 200 p/m",
+      "includes": "Three of us",
+      "body": "My wife is the better shopper. I'm the one who goes in for bread and comes out with a braai pack."
+    },
+    {
+      "kind": "line",
+      "title": "Camera finance",
+      "amount": "R2 700 p/m",
+      "includes": "Lens and body on account, 14 months left",
+      "body": "I bought the lens I didn't need. I use it twice a month. I'm still paying."
+    },
+    {
+      "kind": "line",
+      "title": "Black tax",
+      "amount": "R1 200 p/m",
+      "includes": "My parents, my brother's rent",
+      "body": "It's the number I'd cut last. I'd cut the lens first."
+    },
+    {
+      "kind": "line",
+      "title": "Everything else",
+      "amount": "R3 150 p/m",
+      "includes": "Medical aid, electricity, funeral policy, stokvel, data, editing software",
+      "body": "The editing software alone is R480. I forgot I had it until I counted."
+    },
+    {
+      "kind": "reckoning",
+      "title": "What's left",
+      "amount": "R350",
+      "body": "Out of R19 300. My income moves, my debit orders don't."
+    },
+    {
+      "kind": "cta",
+      "title": "I stopped guessing",
+      "body": "I uploaded six months of statements to Beyond Horizon and it sorted every transaction for me.\n\nThe average was R19 300. The best month was R31 000. The worst was R9 000.\n\nNo bank login needed.",
+      "footer": "beyondhorizon.app — free to start"
+    }
+  ]
+}

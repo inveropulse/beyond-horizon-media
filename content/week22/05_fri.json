@@ -1,0 +1,86 @@
+{
+  "income": 21800,
+  "audio": "bed_02.wav",
+  "caption": "R1 900 on shoes she'll wear once, and I'd pay it again. What's the one thing you'd never cut on a big day?",
+  "hashtags": [
+    "#southafrica",
+    "#money",
+    "#salary",
+    "#spendingbreakdown",
+    "#livingcostsSA"
+  ],
+  "theme": {
+    "bg": "#0E1525",
+    "fg": "#FFFFFF",
+    "muted": "#93A4C0",
+    "accent": "#3DDC97",
+    "rule": "#22304A",
+    "wordmark": "Beyond Horizon"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "What my daughter's\n21st costs on\nR21 800 p/m",
+      "footer": "South Africa"
+    },
+    {
+      "kind": "persona",
+      "title": "Living in Thaba Nchu",
+      "body": "Male, 52\nWidower, daughter (20) turning 21\nJob: Grader operator, provincial roads\nNet salary: R21 800 p/m"
+    },
+    {
+      "kind": "line",
+      "title": "The 21st: catering",
+      "amount": "R5 800 p/m",
+      "includes": "60 guests, a cow share, salads, cake",
+      "body": "She wanted 40 people. Then family heard, and now it's 60."
+    },
+    {
+      "kind": "line",
+      "title": "Groceries",
+      "amount": "R2 600 p/m",
+      "includes": "Two of us, and the guests who stay over",
+      "body": "The fridge at home is never really empty. It's just never quiet."
+    },
+    {
+      "kind": "line",
+      "title": "The 21st: DJ and photos",
+      "amount": "R2 400 p/m",
+      "includes": "Sound hire, MC, a photographer for four hours",
+      "body": "Her mother would have done the playlist herself. I've hired someone who doesn't know her taste."
+    },
+    {
+      "kind": "line",
+      "title": "Dress and shoes",
+      "amount": "R1 900 p/m",
+      "includes": "Dress, shoes, hair and makeup on the day",
+      "body": "R1 900 for shoes she'll wear once. I paid and said nothing."
+    },
+    {
+      "kind": "line",
+      "title": "Black tax",
+      "amount": "R1 500 p/m",
+      "includes": "My sister's kids, my late wife's mother",
+      "body": "This one has run since 2019. I never reduced it."
+    },
+    {
+      "kind": "line",
+      "title": "Everything else",
+      "amount": "R6 950 p/m",
+      "includes": "Car instalment, petrol, medical aid, electricity, funeral policy, stokvel",
+      "body": "R3 100 of this is a car instalment I could have avoided if I'd kept the old bakkie."
+    },
+    {
+      "kind": "reckoning",
+      "title": "What's left",
+      "amount": "R650",
+      "body": "Out of R21 800. This month it's all gone before the 21st has even happened."
+    },
+    {
+      "kind": "cta",
+      "title": "I stopped guessing",
+      "body": "I uploaded my statement to Beyond Horizon and it showed me last year's birthday month.\n\nThis one is bigger. I knew it would be.\n\nNo bank login needed.",
+      "footer": "beyondhorizon.app — free to start"
+    }
+  ]
+}

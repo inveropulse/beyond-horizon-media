@@ -1,0 +1,86 @@
+{
+  "income": 12600,
+  "audio": "bed_01.wav",
+  "caption": "My husband's piecework is R4 000 some months and nothing in others. How do you budget around irregular income?",
+  "hashtags": [
+    "#southafrica",
+    "#salary",
+    "#budgeting",
+    "#spendingbreakdown",
+    "#budgetingforsouthafricans"
+  ],
+  "theme": {
+    "bg": "#0E1525",
+    "fg": "#FFFFFF",
+    "muted": "#93A4C0",
+    "accent": "#3DDC97",
+    "rule": "#22304A",
+    "wordmark": "Beyond Horizon"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "How I spend\nmy R12 600\np/m salary",
+      "footer": "South Africa"
+    },
+    {
+      "kind": "persona",
+      "title": "Living in Khayelitsha",
+      "body": "Female, 38\nMarried, three kids (14, 10 and 5)\nJob: Machinist, clothing factory\nNet salary: R12 600 p/m"
+    },
+    {
+      "kind": "line",
+      "title": "Groceries",
+      "amount": "R4 100 p/m",
+      "includes": "Five people, Shoprite and the spaza on credit",
+      "body": "The spaza keeps a book for me. I pay it off on payday and start the book again."
+    },
+    {
+      "kind": "line",
+      "title": "Rent",
+      "amount": "R2 600 p/m",
+      "includes": "Two rooms and a kitchen, backyard",
+      "body": "My husband does piecework. Some months it's R4 000, some months it's nothing."
+    },
+    {
+      "kind": "line",
+      "title": "Taxi fare",
+      "amount": "R1 700 p/m",
+      "includes": "Me to the factory, the older two to school",
+      "body": "Scholar transport for the 10 year old is R400 of this."
+    },
+    {
+      "kind": "line",
+      "title": "School costs",
+      "amount": "R950 p/m",
+      "includes": "Uniform, projects, the Grade 9 trip deposit",
+      "body": "Every term there is a letter. Every letter has a number on it."
+    },
+    {
+      "kind": "line",
+      "title": "Black tax",
+      "amount": "R800 p/m",
+      "includes": "My parents in Lusikisiki",
+      "body": "I send it by phone on the 28th. My mother says thank you in a voice note."
+    },
+    {
+      "kind": "line",
+      "title": "Everything else",
+      "amount": "R2 150 p/m",
+      "includes": "Prepaid electricity, funeral policy, burial society, stokvel, airtime, Friday takeaways",
+      "body": "R450 of this is takeaways on Fridays. I'm the only one who works Saturdays, so we eat out on Friday."
+    },
+    {
+      "kind": "reckoning",
+      "title": "What's left",
+      "amount": "R300",
+      "body": "Out of R12 600. About R10 a day for five of us."
+    },
+    {
+      "kind": "cta",
+      "title": "I stopped guessing",
+      "body": "I uploaded my statement to Beyond Horizon and it sorted every transaction for me.\n\nThe spaza book is the part it can't see.\n\nNo bank login needed.",
+      "footer": "beyondhorizon.app — free to start"
+    }
+  ]
+}
