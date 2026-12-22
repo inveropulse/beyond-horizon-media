@@ -23,6 +23,12 @@ treats every folder in `content/` as a week and would try to publish it.
 |---|---|---|
 | Explainer (kinetic type) | `title`, `list`, `calendar`, `bigstat`, `upload`, `question` | one money idea, shown with numbers that move |
 | Stick figure story | `stick_beat`, `stick_story` | a relatable money situation told as a short story |
+| Myth vs fact | `title`, `myth`, `question` | a belief struck through and stamped, then the sum that corrects it |
+| Quiz | `title`, `quiz`, `question` | A or B with a 3-second countdown, reveal with yearly totals; a small figure reacts |
+| Money word | `word`, `bars`, `title`, `question` | one term defined like a dictionary entry, then shown on a chart |
+
+Quiz options carry `calc: [amount, times]`; the render refuses to start if the
+product isn't the `yearly` figure or `winner` isn't the bigger one.
 
 Every scene takes `seconds`. Times inside a scene (`at`, `first_at`, `every`)
 are seconds from the start of that scene.
@@ -44,11 +50,14 @@ with `total` is checked the same way.
 
 ## Sound
 
-The render carries a quiet synthesised pad plus ticks, dings, whooshes and a
-thud on the cues, so it is never silent and nothing needs licensing. Each spec
-has a `sound` brief: the intended sound is a platform track added in the
-TikTok or Instagram app (or through Buffer's Instagram audio search), with the
-built-in bed turned down. Set `"bed": false` in a spec for effects only.
+Every video gets a generated music bed (`bhvideo/music.py`) plus ticks,
+dings, whooshes and thuds on the cues, mixed and loudness-normalised to about
+-14 LUFS, which is where TikTok and Reels content sits. Nothing needs
+licensing. Pick the bed with `"music"` in the spec: `amapiano` (default),
+`gameshow` or `lofi`; `null` gives effects only. The beds put their energy in
+the range phone speakers actually play (claps, hats, plucked chords, a
+saturated log drum); an earlier sine pad was inaudible on a phone. A trending
+sound can still be added in the app; each spec's `sound` field says what fits.
 
 ## Rules carried over from the carousels
 

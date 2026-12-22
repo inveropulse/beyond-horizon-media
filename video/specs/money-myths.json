@@ -1,0 +1,63 @@
+{
+  "format": "myth-vs-fact",
+  "music": "amapiano",
+  "cover_at": 11.5,
+  "caption": "Three money myths and the plain maths behind them. No judgement, most of us have believed at least one. Which one did you believe?",
+  "hashtags": [
+    "#southafrica",
+    "#moneymyths",
+    "#moneytok",
+    "#personalfinance",
+    "#financialliteracy"
+  ],
+  "sound": "Built-in amapiano bed. A trending amapiano or upbeat instrumental can replace it in the app.",
+  "scenes": [
+    {
+      "type": "title",
+      "seconds": 3.4,
+      "text": "3 money myths\nthe maths\ndisagrees with",
+      "size": 118,
+      "sub": "Do the sums with me.",
+      "sub_at": 1.2
+    },
+    {
+      "type": "myth",
+      "seconds": 7.8,
+      "counter": "Myth 1 of 3",
+      "myth": "“R50 a day is\nsmall money.”",
+      "fact": [
+        "R50 × 30 days = *R1 500* a month",
+        "R1 500 × 12 = *R18 000* a year",
+        "Still just R50 a day."
+      ]
+    },
+    {
+      "type": "myth",
+      "seconds": 7.8,
+      "counter": "Myth 2 of 3",
+      "myth": "“20% off means\nI saved money.”",
+      "fact": [
+        "R800 jacket at 20% off:\nyou pay *R640*",
+        "It's R160 saved only if you\nwere buying it anyway.",
+        "Otherwise it's !R640! spent."
+      ]
+    },
+    {
+      "type": "myth",
+      "seconds": 7.8,
+      "counter": "Myth 3 of 3",
+      "myth": "“R100 a month is\ntoo little to save.”",
+      "fact": [
+        "R100 × 12 = *R1 200* a year",
+        "Five years: *R6 000*",
+        "And that's before any interest."
+      ]
+    },
+    {
+      "type": "question",
+      "seconds": 3.4,
+      "text": "Which one did\nyou believe?",
+      "sub": "beyondhorizon.app"
+    }
+  ]
+}

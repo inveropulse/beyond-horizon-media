@@ -1,0 +1,117 @@
+{
+  "format": "quiz",
+  "music": "gameshow",
+  "cover_at": 5.5,
+  "caption": "Three quick ones: which costs more over a year? The small daily ones add up faster than they look. How many did you get right?",
+  "hashtags": [
+    "#southafrica",
+    "#moneyquiz",
+    "#moneytok",
+    "#budgetingforsouthafricans",
+    "#personalfinance"
+  ],
+  "sound": "Built-in game-show bed with countdown ticks. Keep it; the ticks are part of the format.",
+  "scenes": [
+    {
+      "type": "title",
+      "seconds": 3.2,
+      "text": "Quick quiz:\nwhich costs more\nin a year?",
+      "size": 112,
+      "sub": "You get 3 seconds each.",
+      "sub_at": 1.0
+    },
+    {
+      "type": "quiz",
+      "seconds": 8.0,
+      "counter": "Question 1 of 3",
+      "winner": "A",
+      "react": "cheer",
+      "options": [
+        {
+          "label": "R35 coffee, every workday",
+          "detail": "Monday to Friday",
+          "sum": "R35 × 260 workdays",
+          "yearly": 9100,
+          "calc": [
+            35,
+            260
+          ]
+        },
+        {
+          "label": "R399 gym contract",
+          "detail": "One debit order a month",
+          "sum": "R399 × 12 months",
+          "yearly": 4788,
+          "calc": [
+            399,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "seconds": 8.0,
+      "counter": "Question 2 of 3",
+      "winner": "B",
+      "react": "shrug",
+      "options": [
+        {
+          "label": "R149 monthly data",
+          "detail": "One debit order a month",
+          "sum": "R149 × 12 months",
+          "yearly": 1788,
+          "calc": [
+            149,
+            12
+          ]
+        },
+        {
+          "label": "R15 bundle, 3 times a week",
+          "detail": "Bought whenever data runs out",
+          "sum": "R15 × 156 times",
+          "yearly": 2340,
+          "calc": [
+            15,
+            156
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "seconds": 8.0,
+      "counter": "Question 3 of 3",
+      "winner": "B",
+      "react": "cheer",
+      "options": [
+        {
+          "label": "R99 streaming subscription",
+          "detail": "Every month",
+          "sum": "R99 × 12 months",
+          "yearly": 1188,
+          "calc": [
+            99,
+            12
+          ]
+        },
+        {
+          "label": "R12 sweets at the till, every day",
+          "detail": "Just a small thing",
+          "sum": "R12 × 365 days",
+          "yearly": 4380,
+          "calc": [
+            12,
+            365
+          ]
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "seconds": 3.2,
+      "text": "How many did\nyou get right?",
+      "sub": "beyondhorizon.app"
+    }
+  ]
+}

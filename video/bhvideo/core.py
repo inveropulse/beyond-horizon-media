@@ -327,3 +327,21 @@ def count_to(frame, start, length, a, b):
 def polar(cx, cy, r, deg):
     a = math.radians(deg)
     return cx + r * math.cos(a), cy + r * math.sin(a)
+
+
+def stamp(cv: Canvas, cx, cy, label, color, angle=-8.0, scale=1.0, alpha=1.0, size=64):
+    """A rubber-stamp label: outlined box with text, rotated, popped in by scale."""
+    if alpha <= 0 or scale <= 0:
+        return
+    f = font("display", 700, size * scale)
+    tw = f.getlength(label)
+    pad = 26 * SS * scale
+    bw, bh = int(tw + pad * 2), int(size * SS * scale * 1.5)
+    im = Image.new("RGBA", (bw + 20, bh + 20), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    a = int(255 * clamp(alpha))
+    d.rounded_rectangle([10, 10, 10 + bw, 10 + bh], radius=int(14 * SS * scale),
+                        outline=(*color, a), width=max(2, int(7 * SS * scale)))
+    d.text((10 + bw / 2, 10 + bh / 2), label, font=f, fill=(*color, a), anchor="mm")
+    im = im.rotate(angle, resample=Image.BICUBIC, expand=True)
+    cv.img.paste(im, (int(cv.s(cx) - im.width / 2), int(cv.s(cy) - im.height / 2)), im)

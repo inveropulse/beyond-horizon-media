@@ -24,6 +24,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bhvideo import audio  # noqa: E402
 from bhvideo.core import FPS, H, W, Canvas, chrome  # noqa: E402
 from bhvideo.scenes import REGISTRY, S  # noqa: E402
+from bhvideo.scenes2 import REGISTRY2  # noqa: E402
+
+REGISTRY.update(REGISTRY2)
+FIGURE = {"stick_beat", "stick_story", "quiz"}
 
 
 def plan(spec):
@@ -42,7 +46,7 @@ def frames(spec, only=None):
     ctx = {"pose_in": None}
     for start, dur, sc in scenes:
         draw, _ = REGISTRY[sc["type"]]
-        is_stick = sc["type"].startswith("stick")
+        is_stick = sc["type"] in FIGURE
         ctx["pose_in"] = ctx.get("pose_out") if is_stick else None
         ctx["scale_in"] = ctx.get("scale_out") if is_stick else None
         ctx.pop("pose_out", None)
@@ -52,7 +56,7 @@ def frames(spec, only=None):
             ctx["frame"] = g
             if only is not None and g not in only:
                 # still advance pose state for continuity
-                if sc["type"].startswith("stick") and f == dur - 1:
+                if sc["type"] in FIGURE and f == dur - 1:
                     cv = Canvas()
                     draw(cv, f, sc, dur, ctx)
                 continue
@@ -90,6 +94,16 @@ def check(spec):
             spent = sum(e["amount"] for e in sc["events"])
             if sc["balance"] - spent != sc["ends_at"]:
                 problems.append(f"story arithmetic: {sc['balance']} - {spent} != {sc['ends_at']}")
+        if sc["type"] == "quiz":
+            for o in sc["options"]:
+                a_, b_ = o["calc"]
+                if a_ * b_ != o["yearly"]:
+                    problems.append(f"quiz: {a_} x {b_} != {o['yearly']}")
+            top = max(sc["options"], key=lambda o: o["yearly"])
+            if "AB"[sc["options"].index(top)] != sc["winner"]:
+                problems.append(f"quiz winner should be {'AB'[sc['options'].index(top)]}")
+        if sc["type"] == "bars":
+            pass
         if sc["type"] == "list" and "total" in sc:
             got = sum(i["amount"] for i in sc["items"])
             if got != sc["total"]:
@@ -123,7 +137,7 @@ def main():
 
     with tempfile.TemporaryDirectory() as tmp:
         wav = os.path.join(tmp, "audio.wav")
-        audio.build(total / FPS, cues(spec), wav, bed=spec.get("bed", True))
+        audio.build(total / FPS, cues(spec), wav, style=spec.get("music", "amapiano"))
         mp4 = os.path.join(a.out, f"{name}.mp4")
         cmd = [
             "ffmpeg", "-y", "-loglevel", "error",
@@ -131,7 +145,8 @@ def main():
             "-i", wav,
             "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
             "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
-            "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", mp4,
+            "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "44100",
+            "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", mp4,
         ]
         p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
         t0 = time.time()

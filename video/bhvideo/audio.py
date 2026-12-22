@@ -1,9 +1,8 @@
 """Synthesised sound: a soft pad bed plus UI effects on the scene cues.
 
-Everything here is generated, so there is nothing to license. The bed is
-deliberately quiet and plain: the expectation is that a trending sound is
-layered on in the TikTok or Instagram app, or attached through Buffer's
-Instagram audio search, with this track turned down or off.
+Everything here is generated, so there is nothing to license. The music bed
+comes from music.py; a trending sound can still be layered on in the TikTok or
+Instagram app, or attached through Buffer's Instagram audio search.
 """
 from __future__ import annotations
 
@@ -82,22 +81,24 @@ def pad(seconds: float, bpm: float = 84) -> np.ndarray:
     return out / np.max(np.abs(out)) * 0.12
 
 
-def build(seconds: float, cues: list, path: str, bed: bool = True):
+def build(seconds: float, cues: list, path: str, style: str | None = "amapiano"):
+    from .music import bed
     n = int(seconds * SR)
-    mix = pad(seconds) if bed else np.zeros(n)
+    mix = bed(style, seconds) if style else np.zeros(n)
     for t, name in cues:
         s = sfx(name)
         a = int(t * SR)
         if a >= n:
             continue
         b = min(n, a + len(s))
-        mix[a:b] += s[: b - a]
+        mix[a:b] += 1.4 * s[: b - a]
     # fade out the last half second
     f = int(0.5 * SR)
     mix[-f:] *= np.linspace(1, 0, f)
-    peak = np.max(np.abs(mix))
-    if peak > 0.95:
-        mix *= 0.95 / peak
+    # gentle saturation as a limiter: lifts loudness without hard clipping,
+    # so the ffmpeg loudness pass has headroom to reach -14 LUFS cleanly
+    mix = mix / (np.max(np.abs(mix)) + 1e-9)
+    mix = np.tanh(mix * 2.4) / np.tanh(2.4) * 0.92
     pcm = (mix * 32767).astype(np.int16)
     stereo = np.repeat(pcm[:, None], 2, axis=1)
     with wave.open(path, "wb") as w:

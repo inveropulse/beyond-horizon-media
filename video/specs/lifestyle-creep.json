@@ -1,0 +1,63 @@
+{
+  "format": "money-word",
+  "music": "lofi",
+  "cover_at": 2.5,
+  "caption": "Lifestyle creep: the salary goes up R8 000 and somehow there's R200 less left over. Every upgrade made sense at the time. Has your spending grown with your salary?",
+  "hashtags": [
+    "#southafrica",
+    "#lifestylecreep",
+    "#moneytok",
+    "#financialliteracy",
+    "#howispendmysalary"
+  ],
+  "sound": "Built-in lo-fi bed. Any calm lo-fi track works in its place.",
+  "scenes": [
+    {
+      "type": "word",
+      "seconds": 6.0,
+      "word": "Lifestyle\ncreep",
+      "pos": "noun",
+      "definition": "When your spending rises every time your income does, so there's never more left over."
+    },
+    {
+      "type": "bars",
+      "seconds": 8.6,
+      "title": "Same person,\nthree salaries",
+      "a_label": "Salary",
+      "b_label": "Spending",
+      "first_at": 0.6,
+      "every": 1.9,
+      "groups": [
+        {
+          "label": "Year 1",
+          "a": 18000,
+          "b": 17500
+        },
+        {
+          "label": "Year 3",
+          "a": 22000,
+          "b": 21600
+        },
+        {
+          "label": "Year 5",
+          "a": 26000,
+          "b": 25700
+        }
+      ]
+    },
+    {
+      "type": "title",
+      "seconds": 4.6,
+      "text": "Salary: *+R8 000*\nLeft over: !−R200!",
+      "size": 100,
+      "sub": "Nobody chose it. It just crept in.",
+      "sub_at": 1.4
+    },
+    {
+      "type": "question",
+      "seconds": 3.4,
+      "text": "Has your spending\ngrown with your\nsalary?",
+      "sub": "beyondhorizon.app"
+    }
+  ]
+}
