@@ -1,7 +1,7 @@
 {
   "format": "myth-vs-fact",
   "music": "amapiano",
-  "cover_at": 11.5,
+  "cover_at": 12,
   "caption": "Three money myths and the plain maths behind them. No judgement, most of us have believed at least one. Which one did you believe?",
   "hashtags": [
     "#southafrica",
@@ -14,50 +14,95 @@
   "scenes": [
     {
       "type": "title",
-      "seconds": 3.4,
       "text": "3 money myths\nthe maths\ndisagrees with",
       "size": 118,
       "sub": "Do the sums with me.",
-      "sub_at": 1.2
+      "sub_at": "vo1",
+      "vo": [
+        "Three money myths that the maths completely disagrees with.",
+        "Do the sums with me."
+      ]
     },
     {
       "type": "myth",
-      "seconds": 7.8,
       "counter": "Myth 1 of 3",
       "myth": "“R50 a day is\nsmall money.”",
       "fact": [
         "R50 × 30 days = *R1 500* a month",
         "R1 500 × 12 = *R18 000* a year",
         "Still just R50 a day."
+      ],
+      "vo": [
+        "Myth one. R50 a day is small money.",
+        "Not quite.",
+        "Fifty rand, times thirty days, is fifteen hundred rand a month.",
+        "Times twelve, that's eighteen thousand rand a year.",
+        "And it still feels like just fifty rand a day."
+      ],
+      "strike_at": "vo1",
+      "fact_at": "vo2-0.3",
+      "fact_times": [
+        "vo2",
+        "vo3",
+        "vo4"
       ]
     },
     {
       "type": "myth",
-      "seconds": 7.8,
       "counter": "Myth 2 of 3",
       "myth": "“20% off means\nI saved money.”",
       "fact": [
         "R800 jacket at 20% off:\nyou pay *R640*",
         "It's R160 saved only if you\nwere buying it anyway.",
         "Otherwise it's !R640! spent."
+      ],
+      "vo": [
+        "Myth two. Twenty percent off means I saved money.",
+        "Not quite.",
+        "An eight hundred rand jacket at twenty percent off costs six hundred and forty rand.",
+        "You only saved a hundred and sixty if you were buying it anyway.",
+        "Otherwise, you just spent six hundred and forty."
+      ],
+      "strike_at": "vo1",
+      "fact_at": "vo2-0.3",
+      "fact_times": [
+        "vo2",
+        "vo3",
+        "vo4"
       ]
     },
     {
       "type": "myth",
-      "seconds": 7.8,
       "counter": "Myth 3 of 3",
       "myth": "“R100 a month is\ntoo little to save.”",
       "fact": [
         "R100 × 12 = *R1 200* a year",
         "Five years: *R6 000*",
         "And that's before any interest."
+      ],
+      "vo": [
+        "Myth three. A hundred rand a month is too little to save.",
+        "Not quite.",
+        "A hundred rand a month is twelve hundred rand a year.",
+        "Over five years, that's six thousand rand.",
+        "And that's before any interest."
+      ],
+      "strike_at": "vo1",
+      "fact_at": "vo2-0.3",
+      "fact_times": [
+        "vo2",
+        "vo3",
+        "vo4"
       ]
     },
     {
       "type": "question",
-      "seconds": 3.4,
       "text": "Which one did\nyou believe?",
-      "sub": "beyondhorizon.app"
+      "sub": "beyondhorizon.app",
+      "vo": [
+        "So, which one did you believe? Tell me in the comments."
+      ]
     }
-  ]
+  ],
+  "voice": "af_heart"
 }

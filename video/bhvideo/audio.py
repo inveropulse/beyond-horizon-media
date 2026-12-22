@@ -81,24 +81,41 @@ def pad(seconds: float, bpm: float = 84) -> np.ndarray:
     return out / np.max(np.abs(out)) * 0.12
 
 
-def build(seconds: float, cues: list, path: str, style: str | None = "amapiano"):
+def build(seconds: float, cues: list, path: str, style: str | None = "amapiano", voice: list | None = None):
+    """Music bed, ducked under the voiceover, plus effects on the cues."""
     from .music import bed
     n = int(seconds * SR)
-    mix = bed(style, seconds) if style else np.zeros(n)
+    music = bed(style, seconds) if style else np.zeros(n)
+    vox = np.zeros(n)
+    duck = np.ones(n)
+    for line in voice or []:
+        x = line.get("samples")
+        if x is None:
+            continue
+        a = int(line["start"] * SR)
+        b = min(n, a + len(x))
+        vox[a:b] += x[: b - a]
+        duck[max(0, a - int(0.08 * SR)):min(n, b + int(0.25 * SR))] = 0.32
+    # smooth the ducking so the music breathes rather than jumps
+    k = int(0.12 * SR)
+    c = np.cumsum(np.concatenate([[0.0], duck]))
+    sm = (c[k:] - c[:-k]) / k
+    duck = np.concatenate([sm, np.full(n - len(sm), duck[-1])])
+    fx = np.zeros(n)
     for t, name in cues:
-        s = sfx(name)
+        e = sfx(name)
         a = int(t * SR)
         if a >= n:
             continue
-        b = min(n, a + len(s))
-        mix[a:b] += 1.4 * s[: b - a]
-    # fade out the last half second
+        b = min(n, a + len(e))
+        fx[a:b] += e[: b - a]
+    has_voice = np.any(vox)
+    mix = music * duck * (0.55 if has_voice else 1.0) + fx * (0.7 if has_voice else 1.4) + vox * 1.0
     f = int(0.5 * SR)
     mix[-f:] *= np.linspace(1, 0, f)
-    # gentle saturation as a limiter: lifts loudness without hard clipping,
-    # so the ffmpeg loudness pass has headroom to reach -14 LUFS cleanly
+    # gentle saturation as a limiter so the loudness pass has headroom
     mix = mix / (np.max(np.abs(mix)) + 1e-9)
-    mix = np.tanh(mix * 2.4) / np.tanh(2.4) * 0.92
+    mix = np.tanh(mix * 1.8) / np.tanh(1.8) * 0.92
     pcm = (mix * 32767).astype(np.int16)
     stereo = np.repeat(pcm[:, None], 2, axis=1)
     with wave.open(path, "wb") as w:

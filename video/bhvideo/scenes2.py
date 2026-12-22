@@ -71,8 +71,9 @@ def myth(cv: Canvas, f, sc, dur, ctx):
         _pill(cv, MARGIN, y + d2, "FACT", GREEN, alpha=o2 * a)
     y += 100
     every = S(sc.get("every", 0.9))
+    ft = [S(t) for t in sc["fact_times"]] if sc.get("fact_times") else None
     for i, txt in enumerate(sc["fact"]):
-        t0 = fact_at + 6 + i * every
+        t0 = ft[i] if ft else fact_at + 6 + i * every
         fl = layout(txt, "display", 600, sc.get("fact_size", 66))
         if f >= t0:
             o3, d3 = enter(f, t0)
@@ -83,7 +84,7 @@ def myth(cv: Canvas, f, sc, dur, ctx):
 def myth_cues(sc):
     s, fa, ev = sc.get("strike_at", 2.0), sc.get("fact_at", 2.7), sc.get("every", 0.9)
     cues = [(0.0, "pop"), (s, "whoosh"), (s + 4 / FPS, "thud"), (fa, "ding")]
-    cues += [(fa + 6 / FPS + i * ev, "tick") for i in range(len(sc["fact"]))]
+    cues += [(t, "tick") for t in (sc.get("fact_times") or [fa + 6 / FPS + i * ev for i in range(len(sc["fact"]))])]
     return cues
 
 
@@ -204,14 +205,15 @@ def bars(cv: Canvas, f, sc, dur, ctx):
         lx += 70 + text_w(lab, "body", 500, 38) + 30
     groups = sc["groups"]
     vmax = max(max(g["a"], g["b"]) for g in groups)
-    base_y = sc.get("base_y", 1210)
+    base_y = sc.get("base_y", 1110)
     chart_h = base_y - (ly + 110)
     gw = CONTENT_W / len(groups)
     bw = gw * 0.3
     first, every = S(sc.get("first_at", 0.6)), S(sc.get("every", 1.8))
     cv.rect(MARGIN, base_y, CONTENT_W, 3, MUTED, op * a * 0.6)
+    gt = [S(t) for t in sc["times"]] if sc.get("times") else [first + i * every for i in range(len(groups))]
     for i, g in enumerate(groups):
-        t0 = first + i * every
+        t0 = gt[i]
         if f < t0:
             continue
         gx = MARGIN + i * gw + gw * 0.1
@@ -230,7 +232,8 @@ def bars(cv: Canvas, f, sc, dur, ctx):
 
 def bars_cues(sc):
     first, every = sc.get("first_at", 0.6), sc.get("every", 1.8)
-    return [(0.0, "pop")] + [(first + i * every, "whoosh") for i in range(len(sc["groups"]))]
+    times = sc.get("times") or [first + i * every for i in range(len(sc["groups"]))]
+    return [(0.0, "pop")] + [(t, "whoosh") for t in times]
 
 
 REGISTRY2 = {

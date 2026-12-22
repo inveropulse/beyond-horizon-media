@@ -48,6 +48,26 @@ low thud.
 event `amount` must equal `ends_at`, or the render refuses to start. A `list`
 with `total` is checked the same way.
 
+## Voiceover, captions and motion
+
+Each scene can carry `vo`: a list of lines, spoken by Kokoro (an open-weights
+TTS model run locally, Apache-2.0; setup in `bhvideo/voice.py`). The scene
+then lasts as long as its voiceover. Any time in the scene can be written as
+`vo2` (line 2 starts), `vo2e` (line 2 ends) or `vo2+0.4`, so the visuals land
+on the words. A line can be `{"say": "...", "gap": 3.3}` to leave a pause, as
+the quiz does for its countdown. Write lines as they should be said
+("fifteen hundred rand"). Pick the voice with `"voice"` (`af_heart`,
+`af_bella`, `am_michael`, `bf_emma`...) and pace with `"speed"` (1.15).
+
+Spoken words also appear as captions, three or four words at a time with the
+current word in green (`"captions": false` on a scene turns them off where the
+screen already shows the words; `cap_y` moves them).
+
+Between scenes the frame slides across; inside a scene there is a slow
+push-in and a quick punch-in on every ding and thud; the background drifts.
+
+`--no-voice` renders without the model (timings estimated).
+
 ## Sound
 
 Every video gets a generated music bed (`bhvideo/music.py`) plus ticks,

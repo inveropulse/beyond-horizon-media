@@ -14,14 +14,17 @@
   "scenes": [
     {
       "type": "word",
-      "seconds": 6.0,
       "word": "Lifestyle\ncreep",
       "pos": "noun",
-      "definition": "When your spending rises every time your income does, so there's never more left over."
+      "definition": "When your spending rises every time your income does, so there's never more left over.",
+      "vo": [
+        "Lifestyle creep.",
+        "It's when your spending goes up every time your income does, so there's never more left over."
+      ],
+      "def_at": "vo1"
     },
     {
       "type": "bars",
-      "seconds": 8.6,
       "title": "Same person,\nthree salaries",
       "a_label": "Salary",
       "b_label": "Spending",
@@ -43,21 +46,37 @@
           "a": 26000,
           "b": 25700
         }
+      ],
+      "vo": [
+        "Here's the same person over five years.",
+        "Year one. Eighteen thousand in, five hundred left.",
+        "Year three. Twenty-two thousand in, four hundred left.",
+        "Year five. Twenty-six thousand in, and just three hundred left."
+      ],
+      "times": [
+        "vo1",
+        "vo2",
+        "vo3"
       ]
     },
     {
       "type": "title",
-      "seconds": 4.6,
       "text": "Salary: *+R8 000*\nLeft over: !−R200!",
       "size": 100,
       "sub": "Nobody chose it. It just crept in.",
-      "sub_at": 1.4
+      "sub_at": "vo1",
+      "vo": [
+        "The salary went up by eight thousand rand. What's left went down by two hundred.",
+        "Nobody chose it. It just crept in."
+      ]
     },
     {
       "type": "question",
-      "seconds": 3.4,
       "text": "Has your spending\ngrown with your\nsalary?",
-      "sub": "beyondhorizon.app"
+      "sub": "beyondhorizon.app",
+      "vo": [
+        "Has your spending grown with your salary?"
+      ]
     }
   ]
 }

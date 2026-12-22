@@ -1,7 +1,7 @@
 {
   "format": "stick",
   "title": "Payday R18 400, day 12 R212",
-  "cover_at": 2.6,
+  "cover_at": 3.5,
   "caption": "Payday: R18 400. Day 12: R212. Every line made sense on the day, I just never saw the total until it was nearly all gone. What day does your salary usually run out?",
   "hashtags": [
     "#southafrica",
@@ -14,18 +14,17 @@
   "scenes": [
     {
       "type": "stick_beat",
-      "seconds": 3.8,
       "lines": [
         {
           "text": "Payday: *R18 400*",
           "size": 104,
-          "at": 0.1,
+          "at": "vo0",
           "sfx": "ding"
         },
         {
           "text": "Day 12: !R212!",
           "size": 104,
-          "at": 1.7,
+          "at": "vo1",
           "sfx": null
         }
       ],
@@ -35,15 +34,18 @@
           "cheer"
         ],
         [
-          1.75,
+          "vo1",
           "slump"
         ]
       ],
-      "sweat_at": 1.9
+      "sweat_at": "vo1+0.4",
+      "vo": [
+        "Payday. Eighteen thousand four hundred rand.",
+        "Day twelve? Two hundred and twelve."
+      ]
     },
     {
       "type": "stick_story",
-      "seconds": 22.0,
       "balance": 18400,
       "ends_at": 212,
       "lead": 1.1,
@@ -99,38 +101,62 @@
           "phone_happy"
         ],
         [
-          5.6,
+          "vo3",
           "phone"
         ],
         [
-          12.4,
+          "vo5",
           "phone_worry"
         ],
         [
-          17.0,
+          "vo7",
           "wince"
         ],
         [
-          19.4,
+          "vo8",
           "slump"
         ]
       ],
-      "sweat_at": 19.6,
-      "fig_scale": 0.9
+      "sweat_at": "vo8+0.3",
+      "fig_scale": 0.9,
+      "vo": [
+        "Day one. Rent. Fifty-eight hundred.",
+        "Two thousand home to my mom.",
+        "Funeral policy, phone and cover. Sixteen fifty.",
+        "Day two. Stokvel. One thousand.",
+        "Day three. Groceries. Twenty-six hundred.",
+        "Taxi fare for the whole month. Nineteen eighty.",
+        "Day seven. One good weekend. Nineteen hundred.",
+        "Day twelve. Electricity and data. Twelve fifty-eight.",
+        "Two hundred and twelve rand. Eighteen days to payday."
+      ],
+      "times": [
+        "vo0",
+        "vo1",
+        "vo2",
+        "vo3",
+        "vo4",
+        "vo5",
+        "vo6",
+        "vo7"
+      ],
+      "status_end_at": "vo8",
+      "captions": false,
+      "ground": 1570,
+      "vo_lead": 0.9
     },
     {
       "type": "stick_beat",
-      "seconds": 5.2,
       "lines": [
         {
           "text": "Every line made sense\non the day.",
           "size": 84,
-          "at": 0.1
+          "at": "vo0"
         },
         {
           "text": "I just never saw\nthe total until day 12.",
           "size": 84,
-          "at": 1.9,
+          "at": "vo1",
           "color": "green"
         }
       ],
@@ -140,14 +166,17 @@
           "shrug"
         ],
         [
-          2.0,
+          "vo1",
           "think"
         ]
+      ],
+      "vo": [
+        "Every line made sense on the day.",
+        "I just never saw the total until day twelve."
       ]
     },
     {
       "type": "stick_beat",
-      "seconds": 6.0,
       "lines": [
         {
           "text": "Money Rhythm",
@@ -160,12 +189,12 @@
           "size": 48,
           "family": "body",
           "color": "muted",
-          "at": 0.6,
+          "at": "vo0+0.6",
           "line_h": 1.3
         }
       ],
       "strip": {
-        "at": 1.4,
+        "at": "vo1",
         "every": 0.24,
         "checked": 6,
         "tags": {
@@ -189,14 +218,18 @@
           "phone"
         ],
         [
-          2.6,
+          "vo1",
           "phone_happy"
         ]
-      ]
+      ],
+      "vo": [
+        "Money Rhythm is a daily check-in on where you stand.",
+        "Your debit orders and payday, on one calendar."
+      ],
+      "fig_scale": 0.95
     },
     {
       "type": "stick_beat",
-      "seconds": 3.6,
       "fade_out": false,
       "lines": [
         {
@@ -218,7 +251,12 @@
           0,
           "point"
         ]
+      ],
+      "vo": [
+        "What day does your salary usually run out?"
       ]
     }
-  ]
+  ],
+  "voice": "am_michael",
+  "music": "amapiano"
 }

@@ -1,4 +1,4 @@
-"""A procedurally posed stick figure.
+"""A procedurally posed cartoon character (it started life as a stick figure).
 
 A pose is a dict of joint angles in degrees, measured from straight down
 (0 = hanging, 90 = pointing right on screen, -90 = left, 180 = straight up).
@@ -10,7 +10,7 @@ from __future__ import annotations
 
 import math
 
-from .core import CORAL, GREEN, NAVY, WHITE, Canvas, ease_in_out, lerp, progress
+from .core import CORAL, GREEN, NAVY, WHITE, Canvas, ease_in_out, lerp, progress  # noqa: F401
 
 TORSO = 150
 NECK = 18
@@ -64,72 +64,105 @@ def _seg(x, y, deg, length):
     return x + math.sin(a) * length, y + math.cos(a) * length
 
 
+SKIN = (176, 112, 72)
+HAIR = (34, 24, 20)
+SHIRT = GREEN
+PANTS = (66, 104, 160)
+SHOE = WHITE
+INK = (24, 16, 14)
+
+
 def draw(cv: Canvas, hip_x: float, ground_y: float, p: dict, frame: int = 0,
          color=WHITE, alpha: float = 1.0, scale: float = 1.0):
-    """Draw the figure standing on `ground_y`. Returns the right hand position."""
-    k = scale
-    breathe = math.sin(frame / 30 * 2 * math.pi * 0.45) * 2.5  # idle, ~0.45 Hz
-    leg = (THIGH + SHIN) * k
-    hip = (hip_x, ground_y - leg + p["drop"] * k)
+    """Draw the character standing on `ground_y`. Returns (right hand, left hand, head centre).
 
-    # legs
+    A flat cartoon person rather than a line figure: filled limbs, a shirt in
+    brand green, a face with eyes that blink. It keeps breathing and bobbing so
+    it is never frozen on screen.
+    """
+    k = scale
+    tsec = frame / 30
+    breathe = math.sin(tsec * 2 * math.pi * 0.55)
+    bob = abs(math.sin(tsec * 2 * math.pi * 0.55)) * 5 * k
+    leg = (THIGH + SHIN) * k
+    hip = (hip_x, ground_y - leg + p["drop"] * k - bob * 0.4)
+
+    # legs and shoes
     lk = _seg(*hip, p["l_th"], THIGH * k)
     lf = _seg(*lk, p["l_sh"], SHIN * k)
     rk = _seg(*hip, p["r_th"], THIGH * k)
     rf = _seg(*rk, p["r_sh"], SHIN * k)
-    cv.line([hip, lk, lf], color, STROKE * k, alpha)
-    cv.line([hip, rk, rf], color, STROKE * k, alpha)
+    for knee, foot, side in ((lk, lf, -1), (rk, rf, 1)):
+        cv.line([hip, knee, foot], PANTS, 30 * k, alpha)
+        cv.d.ellipse([cv.s(foot[0] - 10 * k + side * 8 * k), cv.s(foot[1] - 9 * k),
+                      cv.s(foot[0] + 22 * k + side * 8 * k - 12 * k), cv.s(foot[1] + 9 * k)],
+                     fill=(*SHOE, int(255 * alpha)))
 
-    # torso (lean tilts it forward, i.e. to the figure's right on screen)
-    sh = _seg(*hip, 180 - p["lean"], TORSO * k + breathe * 0.4)
-    cv.line([hip, sh], color, STROKE * k, alpha)
+    # torso: a shirt-coloured capsule
+    sh = _seg(*hip, 180 - p["lean"], TORSO * 0.82 * k + breathe * 1.5 * k)
+    cv.line([hip, sh], SHIRT, 66 * k, alpha)
 
-    # arms
-    a_l = p["l_up"] - breathe * 0.6
-    a_r = p["r_up"] + breathe * 0.6
-    le = _seg(*sh, a_l, UPPER_ARM * k)
+    # arms: sleeve, forearm, hand
+    a_l = p["l_up"] - breathe * 2
+    a_r = p["r_up"] + breathe * 2
+    sh_l = (sh[0] - 22 * k, sh[1] + 10 * k)
+    sh_r = (sh[0] + 22 * k, sh[1] + 10 * k)
+    le = _seg(*sh_l, a_l, UPPER_ARM * k)
     lh = _seg(*le, p["l_lo"], FOREARM * k)
-    re = _seg(*sh, a_r, UPPER_ARM * k)
+    re = _seg(*sh_r, a_r, UPPER_ARM * k)
     rh = _seg(*re, p["r_lo"], FOREARM * k)
-    cv.line([sh, le, lh], color, STROKE * k, alpha)
-    cv.line([sh, re, rh], color, STROKE * k, alpha)
+    for s_, e_, h_ in ((sh_l, le, lh), (sh_r, re, rh)):
+        cv.line([e_, h_], SKIN, 19 * k, alpha)
+        cv.line([s_, e_], SHIRT, 26 * k, alpha)
+        cv.circle(*h_, 13 * k, SKIN, alpha)
 
-    # head
+    # neck and head
     neck = _seg(*sh, 180 - p["lean"], NECK * k)
-    hc = _seg(*neck, 180 - p["lean"] - p["head"] * 0.3, HEAD_R * k)
-    hc = (hc[0] + p["head"] * 0.35 * k, hc[1] + abs(p["head"]) * 0.25 * k)
-    cv.line([sh, neck], color, STROKE * k, alpha)
-    cv.circle(*hc, HEAD_R * k, color, alpha, width=STROKE * k * 0.85)
+    cv.line([sh, neck], SKIN, 18 * k, alpha)
+    r = HEAD_R * 1.38 * k
+    hc = _seg(*neck, 180 - p["lean"] - p["head"] * 0.25, r * 0.92)
+    hc = (hc[0] + p["head"] * 0.12 * k, hc[1] + abs(p["head"]) * 0.2 * k)
+    cv.circle(*hc, r + 3 * k, WHITE, alpha * 0.9)
+    cv.circle(*hc, r, SKIN, alpha)
+    # hair: a cap over the top of the head
+    cv.d.chord([cv.s(hc[0] - r * 1.02), cv.s(hc[1] - r * 1.08), cv.s(hc[0] + r * 1.02), cv.s(hc[1] + r * 0.62)],
+               188, 352, fill=(*HAIR, int(255 * alpha)))
 
-    # face: looks a little toward where the head tilts
-    fx = hc[0] + p["head"] * 0.25 * k
-    fy = hc[1] + max(0, p["head"]) * 0.18 * k
-    ex, ey = 14 * k, -6 * k
+    # face looks a little toward where the head tilts
+    fx = hc[0] + p["head"] * 0.3 * k
+    fy = hc[1] + 8 * k + max(0, p["head"]) * 0.2 * k
+    blink = (frame % 78) < 4
+    ex = 19 * k
     for sx in (-1, 1):
-        cv.circle(fx + sx * ex, fy + ey, 4.6 * k, color, alpha)
+        x0, y0 = fx + sx * ex, fy - 4 * k
+        if blink:
+            cv.line([(x0 - 7 * k, y0), (x0 + 7 * k, y0)], INK, 3.5 * k, alpha)
+        else:
+            cv.d.ellipse([cv.s(x0 - 8 * k), cv.s(y0 - 10 * k), cv.s(x0 + 8 * k), cv.s(y0 + 10 * k)],
+                         fill=(255, 255, 255, int(255 * alpha)))
+            cv.circle(x0 + p["head"] * 0.05 * k, y0 + 2 * k, 5 * k, INK, alpha)
         if p["brow"] > 0.05:
-            bx = fx + sx * ex
-            by = fy + ey - 13 * k
+            by = y0 - 17 * k
             tilt = 5 * k * p["brow"] * sx
-            cv.line([(bx - 8 * k, by - tilt), (bx + 8 * k, by + tilt)], color, 3.5 * k, alpha * min(1, p["brow"]))
-    # mouth: 1 = smile, 0.5 = flat, 0 = frown
+            cv.line([(x0 - 9 * k, by - tilt), (x0 + 9 * k, by + tilt)], INK, 4 * k, alpha * min(1, p["brow"]))
     m = p["mouth"]
-    my = fy + 16 * k
-    if abs(m - 0.5) < 0.12:
-        cv.line([(fx - 11 * k, my), (fx + 11 * k, my)], color, 4 * k, alpha)
-    elif m > 0.5:
-        r = 14 * k
-        cv.arc(fx, my - r * 0.7, r, 30, 150, color, 4 * k, alpha)
+    my = fy + 18 * k
+    if m > 0.62:
+        w = 15 * k
+        cv.d.chord([cv.s(fx - w), cv.s(my - w * 0.9), cv.s(fx + w), cv.s(my + w * 0.9)], 0, 180,
+                   fill=(*INK, int(255 * alpha)))
+    elif m > 0.38:
+        cv.line([(fx - 9 * k, my), (fx + 9 * k, my)], INK, 4 * k, alpha)
     else:
-        r = 14 * k
-        cv.arc(fx, my + r * 0.9, r, 215, 325, color, 4 * k, alpha)
+        cv.arc(fx, my + 12 * k, 12 * k, 215, 325, INK, 4 * k, alpha)
 
     # phone in the right hand
     if p["phone"] > 0.05:
-        pw, ph = 34 * k, 58 * k
-        cv.rect(rh[0] - pw / 2, rh[1] - ph * 0.8, pw, ph, NAVY, alpha * p["phone"], r=7 * k)
-        cv.outline_rect(rh[0] - pw / 2, rh[1] - ph * 0.8, pw, ph, color, alpha * p["phone"], r=7 * k, width=4 * k)
-        cv.rect(rh[0] - pw / 2 + 7 * k, rh[1] - ph * 0.8 + 9 * k, pw - 14 * k, ph - 22 * k, GREEN, alpha * p["phone"] * 0.8, r=3 * k)
+        pw, ph = 36 * k, 62 * k
+        a = alpha * p["phone"]
+        cv.rect(rh[0] - pw / 2, rh[1] - ph * 0.85, pw, ph, INK, a, r=8 * k)
+        cv.rect(rh[0] - pw / 2 + 5 * k, rh[1] - ph * 0.85 + 6 * k, pw - 10 * k, ph - 14 * k, GREEN, a, r=4 * k)
+        cv.circle(*rh, 13 * k, SKIN, alpha)
     return rh, lh, hc
 
 

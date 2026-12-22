@@ -14,15 +14,17 @@
   "scenes": [
     {
       "type": "title",
-      "seconds": 3.2,
       "text": "Quick quiz:\nwhich costs more\nin a year?",
       "size": 112,
       "sub": "You get 3 seconds each.",
-      "sub_at": 1.0
+      "sub_at": "vo1",
+      "vo": [
+        "Quick quiz. Which one costs more in a year?",
+        "You've got three seconds each."
+      ]
     },
     {
       "type": "quiz",
-      "seconds": 8.0,
       "counter": "Question 1 of 3",
       "winner": "A",
       "react": "cheer",
@@ -47,11 +49,19 @@
             12
           ]
         }
-      ]
+      ],
+      "vo": [
+        "A thirty-five rand coffee every workday, or a three ninety-nine gym contract?",
+        {
+          "say": "The coffee! Nine thousand one hundred rand a year. Almost double the gym.",
+          "gap": 3.3
+        }
+      ],
+      "timer_at": "vo0e+0.15",
+      "captions": false
     },
     {
       "type": "quiz",
-      "seconds": 8.0,
       "counter": "Question 2 of 3",
       "winner": "B",
       "react": "shrug",
@@ -76,11 +86,19 @@
             156
           ]
         }
-      ]
+      ],
+      "vo": [
+        "Monthly data at one forty-nine, or a fifteen rand bundle three times a week?",
+        {
+          "say": "The bundles. Two thousand three hundred and forty rand a year, against seventeen eighty-eight.",
+          "gap": 3.3
+        }
+      ],
+      "timer_at": "vo0e+0.15",
+      "captions": false
     },
     {
       "type": "quiz",
-      "seconds": 8.0,
       "counter": "Question 3 of 3",
       "winner": "B",
       "react": "cheer",
@@ -105,13 +123,25 @@
             365
           ]
         }
-      ]
+      ],
+      "vo": [
+        "A ninety-nine rand streaming subscription, or twelve rand of sweets at the till every day?",
+        {
+          "say": "The sweets! Four thousand three hundred and eighty rand a year. Streaming is just eleven eighty-eight.",
+          "gap": 3.3
+        }
+      ],
+      "timer_at": "vo0e+0.15",
+      "captions": false
     },
     {
       "type": "question",
-      "seconds": 3.2,
       "text": "How many did\nyou get right?",
-      "sub": "beyondhorizon.app"
+      "sub": "beyondhorizon.app",
+      "vo": [
+        "How many did you get right? Comment your score."
+      ]
     }
-  ]
+  ],
+  "voice": "af_bella"
 }

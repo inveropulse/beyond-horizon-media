@@ -14,25 +14,27 @@
   "scenes": [
     {
       "type": "title",
-      "seconds": 3.6,
       "text": "These 7\ndebit orders\ntake *{n}*\nevery month",
       "count": {
         "from": 0,
         "to": 1195,
-        "at": 0.2,
-        "over": 1.4
+        "at": "vo0",
+        "over": 2.2
       },
       "sub": "And they're easy to forget.",
-      "sub_at": 1.8,
-      "size": 124
+      "sub_at": "vo1",
+      "size": 124,
+      "vo": [
+        "These seven debit orders take eleven hundred and ninety-five rand, every single month.",
+        "And they're really easy to forget."
+      ]
     },
     {
       "type": "list",
-      "seconds": 8.6,
       "title": "Each one looks small",
       "total": 1195,
       "total_label": "Every month",
-      "first_at": 0.7,
+      "first_at": "vo1",
       "every": 0.85,
       "items": [
         {
@@ -63,15 +65,33 @@
           "label": "Cloud storage",
           "amount": 45
         }
+      ],
+      "vo": [
+        "Each one looks small.",
+        "The gym you stopped going to. Three ninety-nine.",
+        "Data that auto-renews. Two forty-nine.",
+        "Streaming. One ninety-nine.",
+        "Phone insurance. One twenty-nine.",
+        "A free trial you forgot. Ninety-nine.",
+        "A music app. Seventy-five.",
+        "And cloud storage. Forty-five."
+      ],
+      "times": [
+        "vo1",
+        "vo2",
+        "vo3",
+        "vo4",
+        "vo5",
+        "vo6",
+        "vo7"
       ]
     },
     {
       "type": "calendar",
-      "seconds": 6.4,
       "title": "They go off on\ndifferent days",
       "start_weekday": 2,
       "days": 31,
-      "first_at": 0.7,
+      "first_at": "vo0+0.4",
       "every": 0.42,
       "marks": [
         {
@@ -104,19 +124,30 @@
         }
       ],
       "sub": "So none of them is ever\nbig enough to sting.",
-      "sub_at": 4.0
+      "sub_at": "vo1",
+      "vo": [
+        "They go off on different days.",
+        "So none of them is ever big enough to sting."
+      ],
+      "cap_y": 1440
     },
     {
       "type": "bigstat",
-      "seconds": 5.6,
       "monthly": 1195,
       "times": 12,
       "foot": "That's about R39 a day.",
-      "foot_at": 3.4
+      "foot_at": "vo3",
+      "vo": [
+        "Eleven ninety-five a month.",
+        "Times twelve.",
+        "That's fourteen thousand, three hundred and forty rand a year.",
+        "About thirty-nine rand, every day."
+      ],
+      "x_at": "vo1",
+      "year_at": "vo2"
     },
     {
       "type": "upload",
-      "seconds": 6.2,
       "title": "One statement\nshows them all",
       "rows": [
         [
@@ -141,15 +172,23 @@
         ]
       ],
       "body": "Upload a bank statement to Beyond Horizon and it picks out your recurring debit orders. No bank login.",
-      "body_at": 2.6,
+      "body_at": "vo1",
       "footer": "beyondhorizon.app",
-      "footer_at": 3.4
+      "footer_at": "vo1e",
+      "vo": [
+        "One bank statement shows them all.",
+        "Upload it to Beyond Horizon, and it picks out your recurring debit orders. No bank login needed."
+      ]
     },
     {
       "type": "question",
-      "seconds": 3.4,
       "text": "How many debit orders\ndo you think\nyou have?",
-      "sub": "Guess first, then check."
+      "sub": "Guess first, then check.",
+      "vo": [
+        "How many debit orders do you think you have? Guess first, then check."
+      ]
     }
-  ]
+  ],
+  "music": "amapiano",
+  "voice": "af_heart"
 }

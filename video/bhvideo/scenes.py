@@ -63,7 +63,7 @@ def title(cv: Canvas, f, sc, dur, ctx):
     sub = sc.get("sub")
     if sub:
         blocks.append(layout(sub, "body", 500, sc.get("sub_size", 52), color=MUTED))
-    y = _centre_stack(blocks, CONTENT_TOP, 1400)
+    y = _centre_stack(blocks, CONTENT_TOP, 1300)
     head = layout(text, "display", 700, head_final.size)
     head.size = head_final.size
     op, dy = enter(f)
@@ -94,8 +94,9 @@ def list_(cv: Canvas, f, sc, dur, ctx):
     top = max(sc.get("top", 470), CONTENT_TOP + tl.height + 70)
     total = 0
     right = MARGIN + CONTENT_W
+    times = [S(t) for t in sc["times"]] if sc.get("times") else [first + i * every for i in range(len(items))]
     for i, it in enumerate(items):
-        t0 = first + i * every
+        t0 = times[i]
         y = top + i * row_h
         if f >= t0:
             op, dy = enter(f, t0)
@@ -108,10 +109,10 @@ def list_(cv: Canvas, f, sc, dur, ctx):
             cv.rect(MARGIN, y + row_h - 18, CONTENT_W, 2, NAVY_LIFT, op)
             total += it["amount"]
     # running total, eased so it reads as a count rather than a jump
-    prev = sum(it["amount"] for i, it in enumerate(items) if f >= first + i * every + 8)
+    prev = sum(it["amount"] for i, it in enumerate(items) if f >= times[i] + 8)
     shown = prev
     for i, it in enumerate(items):
-        t0 = first + i * every
+        t0 = times[i]
         if t0 <= f < t0 + 8:
             shown += round(it["amount"] * ease_out((f - t0) / 8))
     ty = top + len(items) * row_h + 40
@@ -123,7 +124,8 @@ def list_(cv: Canvas, f, sc, dur, ctx):
 
 def list_cues(sc):
     first, every = sc.get("first_at", 0.7), sc.get("every", 0.85)
-    return [(0.0, "pop")] + [(first + i * every, "tick") for i in range(len(sc["items"]))]
+    times = sc.get("times") or [first + i * every for i in range(len(sc["items"]))]
+    return [(0.0, "pop")] + [(t, "tick") for t in times]
 
 
 def calendar(cv: Canvas, f, sc, dur, ctx):
@@ -177,11 +179,11 @@ def bigstat(cv: Canvas, f, sc, dur, ctx):
     m, mult = sc["monthly"], sc.get("times", 12)
     yearly = m * mult
     _laid_block(cv, f, 0, f"*{rand(m)}* a month", 360, 96, alpha=a)
-    t_x = S(0.9)
+    t_x = S(sc.get("x_at", 0.9))
     if f >= t_x:
         op, dy = enter(f, t_x)
         cv.text(MARGIN, 520 + dy, f"× {mult} months", "body", 500, 56, MUTED, op * a)
-    t_y = S(1.6)
+    t_y = S(sc.get("year_at", 1.6))
     if f >= t_y:
         op, dy = enter(f, t_y)
         n = count_to(f, t_y, S(1.2), m, yearly)
@@ -195,7 +197,8 @@ def bigstat(cv: Canvas, f, sc, dur, ctx):
 
 
 def bigstat_cues(sc):
-    return [(0.0, "pop"), (0.9, "tick"), (1.6, "whoosh"), (2.8, "ding"), (sc.get("foot_at", 3.2), "pop")]
+    x, y = sc.get("x_at", 0.9), sc.get("year_at", 1.6)
+    return [(0.0, "pop"), (x, "tick"), (y, "whoosh"), (y + 1.2, "ding"), (sc.get("foot_at", 3.2), "pop")]
 
 
 def upload(cv: Canvas, f, sc, dur, ctx):
@@ -217,7 +220,7 @@ def upload(cv: Canvas, f, sc, dur, ctx):
             lw = pw - 48 - (i * 37 % 80)
             cv.rect(px + dx + 26, py + dy + 90 + i * 36, lw, 12, MUTED, op_doc * 0.6, r=6)
     # the phone with recurring items
-    fx, fy, fw, fh = MARGIN + 376, y0, 506, 520
+    fx, fy, fw, fh = MARGIN + 376, y0, 506, 470
     t_ph = S(0.7)
     if f >= t_ph:
         op, dy = enter(f, t_ph)
@@ -233,7 +236,7 @@ def upload(cv: Canvas, f, sc, dur, ctx):
             ry = fy + dy + 120 + i * 72 + d2
             cv.text(fx + 40, ry, lab, "body", 500, 34, WHITE, o2 * a)
             cv.text(fx + fw - 40, ry, rand(amt), "display", 600, 34, GREEN, o2 * a, anchor="ra")
-    by = y0 + 580
+    by = y0 + 520
     if sc.get("body"):
         lb = _laid_block(cv, f, S(sc.get("body_at", 2.4)), sc["body"], by, 48, "body", 400, MUTED,
                          alpha=a, line_h=1.3)
@@ -267,7 +270,12 @@ def question_cues(sc):
 # stick figure scenes
 
 
-def _figure(cv, f, sc, ctx, ground=GROUND, x=FIG_X):
+def _figure(cv, f, sc, ctx, ground=None, x=FIG_X):
+    ground = sc.get("ground", 1370 if ground is None else ground)
+    g_in = ctx.get("ground_in")
+    if g_in is not None:
+        ground = lerp(g_in, ground, ease_out(progress(f, 0, 12)))
+    ctx["ground_out"] = ground
     keys = [(S(t), name) for t, name in sc.get("poses", [[0, "stand"]])]
     start = ctx.get("pose_in")
     if start is not None:
@@ -277,7 +285,7 @@ def _figure(cv, f, sc, ctx, ground=GROUND, x=FIG_X):
         p = stick.blend(start, p, t)
     else:
         p = stick.timeline_pose(f, keys)
-    k = sc.get("fig_scale", 1.4)
+    k = sc.get("fig_scale", 1.2)
     k_in = ctx.get("scale_in")
     if k_in is not None:
         k = lerp(k_in, k, ease_out(progress(f, 0, 12)))
@@ -346,17 +354,18 @@ def stick_story(cv: Canvas, f, sc, dur, ctx):
     figure and lands as a line in the ledger."""
     events = sc["events"]
     lead, every = S(sc.get("lead", 1.2)), S(sc.get("every", 2.3))
+    et = [S(t) for t in sc["times"]] if sc.get("times") else [lead + i * every for i in range(len(events))]
     start_bal = sc["balance"]
     right = MARGIN + CONTENT_W
 
     # where are we in the story
-    k = sum(1 for i in range(len(events)) if f >= lead + i * every)
+    k = sum(1 for i in range(len(events)) if f >= et[i])
     day = events[k - 1]["day"] if k else events[0]["day"]
 
     # balance: counts down as each event's money lands
     bal = start_bal
     for i, ev in enumerate(events):
-        t0 = lead + i * every + 10
+        t0 = et[i] + 10
         bal -= ev["amount"] * ease_out(progress(f, t0, 14))
     bal = round(bal)
     low = bal < sc.get("low_at", 2000)
@@ -368,7 +377,7 @@ def stick_story(cv: Canvas, f, sc, dur, ctx):
     cv.rect(MARGIN, CONTENT_TOP + dy_h, pw, 60, GREEN if not low else CORAL, op_h, r=30)
     cv.text(MARGIN + pw / 2, CONTENT_TOP + 12 + dy_h, label, "body", 700, 34, NAVY, op_h, anchor="ma")
     status = sc.get("status_start", "Payday") if k == 0 else (
-        sc.get("status_end") if k == len(events) and f >= lead + (k - 1) * every + 30 else None)
+        sc.get("status_end") if k == len(events) and f >= S(sc.get("status_end_at", 0)) and f >= et[-1] + 30 else None)
     if status:
         cv.text(MARGIN + pw + 24, CONTENT_TOP + 12 + dy_h, status, "body", 600, 36,
                 CORAL if k else MUTED, op_h)
@@ -378,7 +387,7 @@ def stick_story(cv: Canvas, f, sc, dur, ctx):
     # ledger
     top, row_h = sc.get("ledger_top", 560), sc.get("row_h", 70)
     for i, ev in enumerate(events):
-        t_land = lead + i * every + 12
+        t_land = et[i] + 12
         if f < t_land:
             continue
         op, dy = enter(f, t_land)
@@ -390,7 +399,7 @@ def stick_story(cv: Canvas, f, sc, dur, ctx):
     # figure, then money on top of it
     rh, lh, hc = _figure(cv, f, sc, ctx)
     for i, ev in enumerate(events):
-        t0 = lead + i * every
+        t0 = et[i]
         for j in range(3):
             tt = (f - t0 - j * 3) / 14
             if 0 <= tt <= 1:
@@ -406,7 +415,8 @@ def stick_story(cv: Canvas, f, sc, dur, ctx):
 def stick_story_cues(sc):
     lead, every = sc.get("lead", 1.2), sc.get("every", 2.3)
     cues = [(0.0, "ding")]
-    cues += [(lead + i * every, "whoosh") for i in range(len(sc["events"]))]
+    times = sc.get("times") or [lead + i * every for i in range(len(sc["events"]))]
+    cues += [(t, "whoosh") for t in times]
     if sc.get("sweat_at") is not None:
         cues.append((sc["sweat_at"], "thud"))
     return cues
