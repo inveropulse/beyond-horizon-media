@@ -23,6 +23,7 @@ scripts/validate.py                       spec gates — run before committing a
 scripts/publish.py                        uploads media, schedules in Buffer
 .claude/skills/                           the craft: how to write and how to render
 config.json                               channels, times, media host
+video/                                    vertical videos: render.py, specs/, scene engine (see video/README.md)
 ```
 
 ## Writing a week of content

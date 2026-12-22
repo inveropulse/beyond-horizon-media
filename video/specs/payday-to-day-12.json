@@ -1,0 +1,224 @@
+{
+  "format": "stick",
+  "title": "Payday R18 400, day 12 R212",
+  "cover_at": 2.6,
+  "caption": "Payday: R18 400. Day 12: R212. Every line made sense on the day, I just never saw the total until it was nearly all gone. What day does your salary usually run out?",
+  "hashtags": [
+    "#southafrica",
+    "#payday",
+    "#blacktax",
+    "#howispendmysalary",
+    "#moneytok"
+  ],
+  "sound": "A light, slightly comic instrumental that drops out or turns flat around day 12 (the thud is built in). Add it in the TikTok or Instagram app, or through Buffer's Instagram audio search, and turn the built-in bed down.",
+  "scenes": [
+    {
+      "type": "stick_beat",
+      "seconds": 3.8,
+      "lines": [
+        {
+          "text": "Payday: *R18 400*",
+          "size": 104,
+          "at": 0.1,
+          "sfx": "ding"
+        },
+        {
+          "text": "Day 12: !R212!",
+          "size": 104,
+          "at": 1.7,
+          "sfx": null
+        }
+      ],
+      "poses": [
+        [
+          0,
+          "cheer"
+        ],
+        [
+          1.75,
+          "slump"
+        ]
+      ],
+      "sweat_at": 1.9
+    },
+    {
+      "type": "stick_story",
+      "seconds": 22.0,
+      "balance": 18400,
+      "ends_at": 212,
+      "lead": 1.1,
+      "every": 2.25,
+      "low_at": 2000,
+      "status_start": "Payday",
+      "status_end": "18 days to payday",
+      "events": [
+        {
+          "day": 1,
+          "label": "Rent",
+          "amount": 5800
+        },
+        {
+          "day": 1,
+          "label": "Sent home to my mom",
+          "amount": 2000
+        },
+        {
+          "day": 1,
+          "label": "Funeral policy, phone, cover",
+          "amount": 1650
+        },
+        {
+          "day": 2,
+          "label": "Stokvel",
+          "amount": 1000
+        },
+        {
+          "day": 3,
+          "label": "Groceries",
+          "amount": 2600
+        },
+        {
+          "day": 3,
+          "label": "Taxi fare for the month",
+          "amount": 1980
+        },
+        {
+          "day": 7,
+          "label": "One good weekend",
+          "amount": 1900
+        },
+        {
+          "day": 12,
+          "label": "Electricity and data",
+          "amount": 1258
+        }
+      ],
+      "poses": [
+        [
+          0,
+          "phone_happy"
+        ],
+        [
+          5.6,
+          "phone"
+        ],
+        [
+          12.4,
+          "phone_worry"
+        ],
+        [
+          17.0,
+          "wince"
+        ],
+        [
+          19.4,
+          "slump"
+        ]
+      ],
+      "sweat_at": 19.6,
+      "fig_scale": 0.9
+    },
+    {
+      "type": "stick_beat",
+      "seconds": 5.2,
+      "lines": [
+        {
+          "text": "Every line made sense\non the day.",
+          "size": 84,
+          "at": 0.1
+        },
+        {
+          "text": "I just never saw\nthe total until day 12.",
+          "size": 84,
+          "at": 1.9,
+          "color": "green"
+        }
+      ],
+      "poses": [
+        [
+          0,
+          "shrug"
+        ],
+        [
+          2.0,
+          "think"
+        ]
+      ]
+    },
+    {
+      "type": "stick_beat",
+      "seconds": 6.0,
+      "lines": [
+        {
+          "text": "Money Rhythm",
+          "size": 92,
+          "at": 0.1,
+          "color": "green"
+        },
+        {
+          "text": "A daily check-in on where you stand, with your debit orders and payday on one calendar.",
+          "size": 48,
+          "family": "body",
+          "color": "muted",
+          "at": 0.6,
+          "line_h": 1.3
+        }
+      ],
+      "strip": {
+        "at": 1.4,
+        "every": 0.24,
+        "checked": 6,
+        "tags": {
+          "0": "Rent",
+          "3": "Stokvel",
+          "6": "Payday"
+        },
+        "labels": [
+          "25",
+          "26",
+          "27",
+          "28",
+          "29",
+          "30",
+          "1"
+        ]
+      },
+      "poses": [
+        [
+          0,
+          "phone"
+        ],
+        [
+          2.6,
+          "phone_happy"
+        ]
+      ]
+    },
+    {
+      "type": "stick_beat",
+      "seconds": 3.6,
+      "fade_out": false,
+      "lines": [
+        {
+          "text": "What day does your\nsalary usually\nrun out?",
+          "size": 100,
+          "at": 0.1
+        },
+        {
+          "text": "beyondhorizon.app",
+          "size": 50,
+          "at": 0.8,
+          "color": "green",
+          "family": "display",
+          "weight": 600
+        }
+      ],
+      "poses": [
+        [
+          0,
+          "point"
+        ]
+      ]
+    }
+  ]
+}

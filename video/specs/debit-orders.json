@@ -1,0 +1,155 @@
+{
+  "format": "explainer",
+  "title": "Small debit orders: R1 195 a month you don't notice",
+  "cover_at": 2.2,
+  "caption": "Seven small debit orders. R1 195 a month, R14 340 a year, and not one of them big enough to notice on its own. How many debit orders go off your account every month?",
+  "hashtags": [
+    "#southafrica",
+    "#debitorders",
+    "#moneytok",
+    "#personalfinance",
+    "#budgetingforsouthafricans"
+  ],
+  "sound": "Calm lo-fi or soft amapiano instrumental, no vocals, low in the mix so the on-screen numbers carry it. Add it in the TikTok or Instagram app (or through Buffer's Instagram audio search) and turn the built-in bed down; the built-in ticks and dings can stay.",
+  "scenes": [
+    {
+      "type": "title",
+      "seconds": 3.6,
+      "text": "These 7\ndebit orders\ntake *{n}*\nevery month",
+      "count": {
+        "from": 0,
+        "to": 1195,
+        "at": 0.2,
+        "over": 1.4
+      },
+      "sub": "And they're easy to forget.",
+      "sub_at": 1.8,
+      "size": 124
+    },
+    {
+      "type": "list",
+      "seconds": 8.6,
+      "title": "Each one looks small",
+      "total": 1195,
+      "total_label": "Every month",
+      "first_at": 0.7,
+      "every": 0.85,
+      "items": [
+        {
+          "label": "Gym you stopped going to",
+          "amount": 399
+        },
+        {
+          "label": "Data bundle auto-renew",
+          "amount": 249
+        },
+        {
+          "label": "Streaming",
+          "amount": 199
+        },
+        {
+          "label": "Phone insurance",
+          "amount": 129
+        },
+        {
+          "label": "Free trial you forgot",
+          "amount": 99
+        },
+        {
+          "label": "Music app",
+          "amount": 75
+        },
+        {
+          "label": "Cloud storage",
+          "amount": 45
+        }
+      ]
+    },
+    {
+      "type": "calendar",
+      "seconds": 6.4,
+      "title": "They go off on\ndifferent days",
+      "start_weekday": 2,
+      "days": 31,
+      "first_at": 0.7,
+      "every": 0.42,
+      "marks": [
+        {
+          "day": 1,
+          "amount": 399
+        },
+        {
+          "day": 3,
+          "amount": 199
+        },
+        {
+          "day": 7,
+          "amount": 249
+        },
+        {
+          "day": 15,
+          "amount": 129
+        },
+        {
+          "day": 20,
+          "amount": 75
+        },
+        {
+          "day": 23,
+          "amount": 45
+        },
+        {
+          "day": 28,
+          "amount": 99
+        }
+      ],
+      "sub": "So none of them is ever\nbig enough to sting.",
+      "sub_at": 4.0
+    },
+    {
+      "type": "bigstat",
+      "seconds": 5.6,
+      "monthly": 1195,
+      "times": 12,
+      "foot": "That's about R39 a day.",
+      "foot_at": 3.4
+    },
+    {
+      "type": "upload",
+      "seconds": 6.2,
+      "title": "One statement\nshows them all",
+      "rows": [
+        [
+          "Gym",
+          399
+        ],
+        [
+          "Data bundle",
+          249
+        ],
+        [
+          "Streaming",
+          199
+        ],
+        [
+          "Phone insurance",
+          129
+        ],
+        [
+          "+ 3 more",
+          219
+        ]
+      ],
+      "body": "Upload a bank statement to Beyond Horizon and it picks out your recurring debit orders. No bank login.",
+      "body_at": 2.6,
+      "footer": "beyondhorizon.app",
+      "footer_at": 3.4
+    },
+    {
+      "type": "question",
+      "seconds": 3.4,
+      "text": "How many debit orders\ndo you think\nyou have?",
+      "sub": "Guess first, then check."
+    }
+  ]
+}
